@@ -1,0 +1,54 @@
+{
+  "split_strategy": "chronological_timestamp_ordered",
+  "feature_columns": [
+    "dc_power",
+    "ac_power",
+    "daily_yield",
+    "total_yield",
+    "ambient_temperature",
+    "module_temperature",
+    "irradiation"
+  ],
+  "scaled_feature_columns": [
+    "scaled_dc_power",
+    "scaled_ac_power",
+    "scaled_daily_yield",
+    "scaled_total_yield",
+    "scaled_ambient_temperature",
+    "scaled_module_temperature",
+    "scaled_irradiation"
+  ],
+  "identifier_columns": [
+    "timestamp",
+    "plant_id",
+    "inverter_id",
+    "dataset_source",
+    "data_quality_flags"
+  ],
+  "is_fault_labeled": false,
+  "label_status": "unlabeled_historical",
+  "scaler_fit_split": "train_only",
+  "splits": {
+    "train": {
+      "rows": 93444,
+      "timestamp_min": "2020-05-15T00:00:00+00:00",
+      "timestamp_max": "2020-06-07T19:00:00+00:00"
+    },
+    "validation": {
+      "rows": 21516,
+      "timestamp_min": "2020-06-07T19:15:00+00:00",
+      "timestamp_max": "2020-06-12T21:15:00+00:00"
+    },
+    "test": {
+      "rows": 21516,
+      "timestamp_min": "2020-06-12T21:30:00+00:00",
+      "timestamp_max": "2020-06-17T23:45:00+00:00"
+    }
+  },
+  "artifacts": {
+    "train_csv": "D:\\Chinna\\CODING\\SERVICENOW\\ml\\datasets\\processed\\kaggle_solar\\ml_ready\\train.csv",
+    "val_csv": "D:\\Chinna\\CODING\\SERVICENOW\\ml\\datasets\\processed\\kaggle_solar\\ml_ready\\val.csv",
+    "test_csv": "D:\\Chinna\\CODING\\SERVICENOW\\ml\\datasets\\processed\\kaggle_solar\\ml_ready\\test.csv",
+    "scaler_pipeline": "D:\\Chinna\\CODING\\SERVICENOW\\ml\\datasets\\processed\\kaggle_solar\\ml_ready\\scaler_pipeline.joblib"
+  }
+}

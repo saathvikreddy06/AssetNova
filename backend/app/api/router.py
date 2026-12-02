@@ -1,6 +1,7 @@
 from fastapi import APIRouter
 
 from app.api.routes import (
+    assets,
     diagnostics,
     failures,
     financial_impact,
@@ -12,6 +13,7 @@ from app.api.routes import (
 
 api_router = APIRouter()
 api_router.include_router(health.router, tags=["health"])
+api_router.include_router(assets.router, prefix="/assets", tags=["assets"])
 api_router.include_router(sensors.router, prefix="/sensors", tags=["sensors"])
 api_router.include_router(failures.router, prefix="/failures", tags=["failures"])
 api_router.include_router(diagnostics.router, prefix="/diagnostics", tags=["diagnostics"])

@@ -1,4 +1,10 @@
+from pathlib import Path
+
 from pydantic_settings import BaseSettings, SettingsConfigDict
+from sqlalchemy.engine import URL
+
+BACKEND_DIR = Path(__file__).resolve().parents[2]
+ROOT_DIR = BACKEND_DIR.parent
 
 
 class Settings(BaseSettings):
@@ -10,9 +16,13 @@ class Settings(BaseSettings):
     API_V1_PREFIX: str = "/api/v1"
     CORS_ORIGINS: str = "http://localhost:5173"
 
-    DATABASE_URL: str = (
-        "postgresql+psycopg2://greenguard_user:your_postgres_password_here@localhost:5432/greenguard_db"
-    )
+    POSTGRES_HOST: str = "localhost"
+    POSTGRES_PORT: int = 5432
+    POSTGRES_DB: str = "greenguard_db"
+    POSTGRES_USER: str = "greenguard_user"
+    POSTGRES_PASSWORD: str = ""
+    DATABASE_URL: str | None = None
+    DB_ECHO: bool = False
 
     GEMINI_API_KEY: str = ""
     GEMINI_MODEL: str = "gemini-2.5-flash"
@@ -23,10 +33,24 @@ class Settings(BaseSettings):
     SERVICENOW_TABLE: str = "incident"
 
     model_config = SettingsConfigDict(
-        env_file=".env",
+        env_file=(str(ROOT_DIR / ".env"), str(BACKEND_DIR / ".env")),
         env_file_encoding="utf-8",
         extra="ignore",
     )
+
+    @property
+    def sqlalchemy_database_url(self) -> str | URL:
+        """Return explicit DATABASE_URL or construct a PostgreSQL URL from env vars."""
+        if self.DATABASE_URL:
+            return self.DATABASE_URL
+        return URL.create(
+            drivername="postgresql+psycopg2",
+            username=self.POSTGRES_USER,
+            password=self.POSTGRES_PASSWORD or None,
+            host=self.POSTGRES_HOST,
+            port=self.POSTGRES_PORT,
+            database=self.POSTGRES_DB,
+        )
 
     @property
     def cors_origins_list(self) -> list[str]:

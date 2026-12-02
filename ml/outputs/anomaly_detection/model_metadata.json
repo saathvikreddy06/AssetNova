@@ -1,0 +1,62 @@
+{
+  "created_at": "2026-12-02T08:52:09.196115+00:00",
+  "dataset_source": "kaggle_solar",
+  "is_fault_labeled": false,
+  "model_type": "Hybrid (Deterministic Engineering Rules + IsolationForest)",
+  "isolation_forest_params": {
+    "n_estimators": 200,
+    "max_samples": 2048,
+    "random_state": 42
+  },
+  "feature_columns": [
+    "ac_power",
+    "irradiation",
+    "ambient_temperature",
+    "module_temperature",
+    "temp_delta",
+    "hour_sin",
+    "hour_cos",
+    "is_daylight",
+    "is_weather_missing",
+    "ac_power_roll_mean_4",
+    "ac_power_roll_std_4",
+    "dc_power_roll_std_4",
+    "irradiation_roll_mean_4",
+    "ac_power_diff_1",
+    "ac_power_baseline_dev",
+    "ac_power_baseline_ratio",
+    "dc_ac_ratio_baseline_dev",
+    "efficiency_ratio_vs_baseline",
+    "dc_power_train_inv_z",
+    "ac_power_train_inv_z"
+  ],
+  "threshold": 0.568303,
+  "baseline_summary": {
+    "num_inverters": 44,
+    "plant_dc_ac_ratio_baseline": {
+      "4135001": 10.22168573773808,
+      "4136001": 1.0224449591240887
+    },
+    "global_dc_ac_ratio_fallback": 10.186605919452795
+  },
+  "split_counts": {
+    "train": 93444,
+    "validation": 21516,
+    "test": 21516
+  },
+  "artifacts": {
+    "eda_report_json": "D:\\Chinna\\CODING\\SERVICENOW\\ml\\outputs\\anomaly_detection\\eda_report.json",
+    "eda_report_md": "D:\\Chinna\\CODING\\SERVICENOW\\ml\\outputs\\anomaly_detection\\eda_report.md",
+    "feature_dataset_csv": "D:\\Chinna\\CODING\\SERVICENOW\\ml\\outputs\\anomaly_detection\\feature_dataset.csv",
+    "anomaly_results_csv": "D:\\Chinna\\CODING\\SERVICENOW\\ml\\outputs\\anomaly_detection\\anomaly_results.csv",
+    "model_metrics_json": "D:\\Chinna\\CODING\\SERVICENOW\\ml\\outputs\\anomaly_detection\\model_metrics.json",
+    "model_metadata_json": "D:\\Chinna\\CODING\\SERVICENOW\\ml\\outputs\\anomaly_detection\\model_metadata.json",
+    "model_artifact_joblib": "D:\\Chinna\\CODING\\SERVICENOW\\ml\\outputs\\anomaly_detection\\inverter_anomaly_detector.joblib",
+    "plots": [
+      "D:\\Chinna\\CODING\\SERVICENOW\\ml\\outputs\\anomaly_detection\\plots\\dc_ac_scale_comparison.png",
+      "D:\\Chinna\\CODING\\SERVICENOW\\ml\\outputs\\anomaly_detection\\plots\\anomaly_score_distribution.png",
+      "D:\\Chinna\\CODING\\SERVICENOW\\ml\\outputs\\anomaly_detection\\plots\\top_inverters_anomaly_rate.png",
+      "D:\\Chinna\\CODING\\SERVICENOW\\ml\\outputs\\anomaly_detection\\plots\\sample_inverter_anomaly_timeline.png"
+    ]
+  }
+}

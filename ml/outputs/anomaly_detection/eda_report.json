@@ -1,0 +1,1894 @@
+{
+  "dataset_summary": {
+    "total_rows": 136476,
+    "plants": [
+      "4135001",
+      "4136001"
+    ],
+    "unique_inverters": 44,
+    "timestamp_min": "2020-05-15T00:00:00+00:00",
+    "timestamp_max": "2020-06-17T23:45:00+00:00"
+  },
+  "power_distributions_by_plant": {
+    "4135001": {
+      "row_count": 68778,
+      "unique_inverters": 22,
+      "dc_power": {
+        "count": 68778,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 429.0,
+        "mean": 3147.426211,
+        "p75": 6366.964286,
+        "p95": 11332.742859,
+        "max": 14471.125,
+        "std": 4036.457169
+      },
+      "ac_power": {
+        "count": 68778,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 41.49375,
+        "mean": 307.802752,
+        "p75": 623.61875,
+        "p95": 1106.255625,
+        "max": 1410.95,
+        "std": 394.396439
+      },
+      "daily_yield": {
+        "count": 68778,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 2658.714286,
+        "mean": 3295.968737,
+        "p75": 6274.0,
+        "p95": 8242.0,
+        "max": 9163.0,
+        "std": 3145.178309
+      },
+      "total_yield": {
+        "count": 68778,
+        "missing": 0,
+        "min": 6183645.0,
+        "p25": 6512002.53575,
+        "median": 7146685.0,
+        "mean": 6978711.760671,
+        "p75": 7268705.90625,
+        "p95": 7437055.0,
+        "max": 7846821.0,
+        "std": 416271.982856
+      }
+    },
+    "4136001": {
+      "row_count": 67698,
+      "unique_inverters": 22,
+      "dc_power": {
+        "count": 67698,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 0.0,
+        "mean": 246.701961,
+        "p75": 446.591667,
+        "p95": 1095.958333,
+        "max": 1420.933333,
+        "std": 370.569597
+      },
+      "ac_power": {
+        "count": 67698,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 0.0,
+        "mean": 241.277825,
+        "p75": 438.215,
+        "p95": 1070.671714,
+        "max": 1385.42,
+        "std": 362.112118
+      },
+      "daily_yield": {
+        "count": 67698,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 272.75,
+        "median": 2911.0,
+        "mean": 3294.890295,
+        "p75": 5534.0,
+        "p95": 8792.486667,
+        "max": 9873.0,
+        "std": 2919.448386
+      },
+      "total_yield": {
+        "count": 67698,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 19964944.866667,
+        "median": 282627587.0,
+        "mean": 658944788.423766,
+        "p75": 1348495113.0,
+        "p95": 1795106704.0,
+        "max": 2247916295.0,
+        "std": 729667771.073241
+      }
+    }
+  },
+  "weather_distributions_by_plant": {
+    "4135001": {
+      "ambient_temperature": {
+        "count": 68774,
+        "missing": 4,
+        "min": 20.398505,
+        "p25": 22.724491,
+        "median": 24.670178,
+        "mean": 25.558521,
+        "p75": 27.960429,
+        "p95": 32.206553,
+        "max": 35.252486,
+        "std": 3.3613
+      },
+      "module_temperature": {
+        "count": 68774,
+        "missing": 4,
+        "min": 18.140415,
+        "p25": 21.123944,
+        "median": 24.818984,
+        "mean": 31.244997,
+        "p75": 41.693659,
+        "p95": 54.984794,
+        "max": 65.545714,
+        "std": 12.308283
+      },
+      "irradiation": {
+        "count": 68774,
+        "missing": 4,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 0.03162,
+        "mean": 0.232305,
+        "p75": 0.45488,
+        "p95": 0.85469,
+        "max": 1.221652,
+        "std": 0.301948
+      }
+    },
+    "4136001": {
+      "ambient_temperature": {
+        "count": 67698,
+        "missing": 0,
+        "min": 20.942385,
+        "p25": 24.570349,
+        "median": 26.910352,
+        "mean": 27.986756,
+        "p75": 30.912601,
+        "p95": 35.734887,
+        "max": 39.181638,
+        "std": 4.021294
+      },
+      "module_temperature": {
+        "count": 67698,
+        "missing": 0,
+        "min": 20.265123,
+        "p25": 23.685627,
+        "median": 27.433723,
+        "mean": 32.607233,
+        "p75": 40.019036,
+        "p95": 55.340709,
+        "max": 66.635953,
+        "std": 11.226446
+      },
+      "irradiation": {
+        "count": 67698,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 0.018554,
+        "mean": 0.229204,
+        "p75": 0.431027,
+        "p95": 0.886496,
+        "max": 1.098766,
+        "std": 0.309365
+      }
+    }
+  },
+  "zero_generation_periods": {
+    "total_rows": 136476,
+    "zero_ac_power_rows": 67613,
+    "zero_ac_power_pct": 49.542,
+    "zero_dc_power_rows": 67613,
+    "zero_dc_power_pct": 49.542,
+    "daytime_zero_ac_rows_irr_ge_0_15": 3829,
+    "nighttime_nonzero_ac_rows_gt_5kw": 2808
+  },
+  "daytime_vs_nighttime_patterns": {
+    "daylight_rows": 69110,
+    "nighttime_rows": 67366,
+    "daylight_ac_power": {
+      "count": 69110,
+      "missing": 0,
+      "min": 0.0,
+      "p25": 194.18,
+      "median": 524.096667,
+      "mean": 542.052496,
+      "p75": 840.111429,
+      "p95": 1185.244286,
+      "max": 1410.95,
+      "std": 375.135934
+    },
+    "nighttime_ac_power": {
+      "count": 67366,
+      "missing": 0,
+      "min": 0.0,
+      "p25": 0.0,
+      "median": 0.0,
+      "mean": 0.635869,
+      "p75": 0.0,
+      "p95": 1.29131,
+      "max": 30.24,
+      "std": 3.210685
+    },
+    "daylight_irradiation": {
+      "count": 69106,
+      "missing": 4,
+      "min": 0.020326,
+      "p25": 0.198913,
+      "median": 0.438442,
+      "mean": 0.455139,
+      "p75": 0.693103,
+      "p95": 0.928406,
+      "max": 1.221652,
+      "std": 0.287231
+    },
+    "daylight_module_temp": {
+      "count": 69106,
+      "missing": 4,
+      "min": 18.728929,
+      "p25": 31.829517,
+      "median": 40.641496,
+      "mean": 40.658511,
+      "p75": 49.316922,
+      "p95": 57.891236,
+      "max": 66.635953,
+      "std": 10.683409
+    },
+    "nighttime_module_temp": {
+      "count": 67366,
+      "missing": 0,
+      "min": 18.140415,
+      "p25": 21.09329,
+      "median": 22.527732,
+      "mean": 22.95729,
+      "p75": 24.193991,
+      "p95": 27.992844,
+      "max": 34.227287,
+      "std": 2.550393
+    }
+  },
+  "missing_value_patterns": {
+    "overall": {
+      "timestamp": {
+        "missing_count": 0,
+        "missing_pct": 0.0
+      },
+      "plant_id": {
+        "missing_count": 0,
+        "missing_pct": 0.0
+      },
+      "inverter_id": {
+        "missing_count": 0,
+        "missing_pct": 0.0
+      },
+      "dc_power": {
+        "missing_count": 0,
+        "missing_pct": 0.0
+      },
+      "ac_power": {
+        "missing_count": 0,
+        "missing_pct": 0.0
+      },
+      "daily_yield": {
+        "missing_count": 0,
+        "missing_pct": 0.0
+      },
+      "total_yield": {
+        "missing_count": 0,
+        "missing_pct": 0.0
+      },
+      "ambient_temperature": {
+        "missing_count": 4,
+        "missing_pct": 0.0029
+      },
+      "module_temperature": {
+        "missing_count": 4,
+        "missing_pct": 0.0029
+      },
+      "irradiation": {
+        "missing_count": 4,
+        "missing_pct": 0.0029
+      },
+      "dataset_source": {
+        "missing_count": 0,
+        "missing_pct": 0.0
+      },
+      "data_quality_flags": {
+        "missing_count": 0,
+        "missing_pct": 0.0
+      },
+      "weather_timestamp": {
+        "missing_count": 4,
+        "missing_pct": 0.0029
+      },
+      "weather_time_diff_seconds": {
+        "missing_count": 4,
+        "missing_pct": 0.0029
+      },
+      "weather_matched": {
+        "missing_count": 0,
+        "missing_pct": 0.0
+      },
+      "source_file": {
+        "missing_count": 0,
+        "missing_pct": 0.0
+      },
+      "source_row_number": {
+        "missing_count": 0,
+        "missing_pct": 0.0
+      },
+      "source_record_hash": {
+        "missing_count": 0,
+        "missing_pct": 0.0
+      }
+    },
+    "by_plant": {
+      "4135001": {
+        "ambient_temperature": 4,
+        "module_temperature": 4,
+        "irradiation": 4,
+        "dc_power": 0,
+        "ac_power": 0
+      },
+      "4136001": {
+        "ambient_temperature": 0,
+        "module_temperature": 0,
+        "irradiation": 0,
+        "dc_power": 0,
+        "ac_power": 0
+      }
+    }
+  },
+  "dc_ac_scale_investigation": {
+    "by_plant": {
+      "4135001": {
+        "active_generation_rows": 36007,
+        "dc_to_ac_ratio": {
+          "count": 36007,
+          "missing": 0,
+          "min": 9.38155,
+          "p25": 10.202212,
+          "median": 10.219322,
+          "mean": 10.230695,
+          "p75": 10.245597,
+          "p95": 10.339036,
+          "max": 10.465522,
+          "std": 0.044348
+        }
+      },
+      "4136001": {
+        "active_generation_rows": 31168,
+        "dc_to_ac_ratio": {
+          "count": 31168,
+          "missing": 0,
+          "min": 0.991749,
+          "p25": 1.020113,
+          "median": 1.021911,
+          "mean": 1.023417,
+          "p75": 1.025304,
+          "p95": 1.034757,
+          "max": 1.095543,
+          "std": 0.004894
+        }
+      }
+    },
+    "interpretation": "Plant 4135001 exhibits a median DC_POWER / AC_POWER ratio near ~10.2 during active generation, whereas Plant 4136001 exhibits a ratio near ~1.02. This reflects a plant-level telemetry unit/scaling difference in the source dataset (e.g., DC_POWER reported in 10x smaller units on Plant 1) rather than a confirmed inverter fault. Original DC_POWER measurements are preserved untouched, and downstream features use per-inverter training baselines so cross-plant models are not distorted."
+  },
+  "per_inverter_baselines": {
+    "4135001:1BY6WEcLGh8j5v7": {
+      "plant_id": "4135001",
+      "inverter_id": "1BY6WEcLGh8j5v7",
+      "row_count": 3154,
+      "zero_ac_rows": 1495,
+      "daytime_zero_ac_rows": 19,
+      "dc_power": {
+        "count": 3154,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 302.955357,
+        "mean": 2873.720981,
+        "p75": 5775.53125,
+        "p95": 10588.383929,
+        "max": 13335.14286,
+        "std": 3761.145773
+      },
+      "ac_power": {
+        "count": 3154,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 29.261607,
+        "mean": 281.124073,
+        "p75": 565.209375,
+        "p95": 1034.360804,
+        "max": 1300.171429,
+        "std": 367.646871
+      },
+      "daytime_ac_power_median": 550.8286,
+      "daytime_ac_power_p95": 1121.5812,
+      "median_ac_per_irradiance": 1266.1446
+    },
+    "4135001:1IF53ai7Xc0U56Y": {
+      "plant_id": "4135001",
+      "inverter_id": "1IF53ai7Xc0U56Y",
+      "row_count": 3119,
+      "zero_ac_rows": 1445,
+      "daytime_zero_ac_rows": 0,
+      "dc_power": {
+        "count": 3119,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 451.625,
+        "mean": 3226.336768,
+        "p75": 6494.571428,
+        "p95": 11558.6,
+        "max": 14302.71429,
+        "std": 4117.942833
+      },
+      "ac_power": {
+        "count": 3119,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 43.6875,
+        "mean": 315.488026,
+        "p75": 636.15625,
+        "p95": 1127.899286,
+        "max": 1394.514286,
+        "std": 402.301747
+      },
+      "daytime_ac_power_median": 621.7143,
+      "daytime_ac_power_p95": 1217.6031,
+      "median_ac_per_irradiance": 1379.7016
+    },
+    "4135001:3PZuoBAID5Wc2HD": {
+      "plant_id": "4135001",
+      "inverter_id": "3PZuoBAID5Wc2HD",
+      "row_count": 3118,
+      "zero_ac_rows": 1447,
+      "daytime_zero_ac_rows": 0,
+      "dc_power": {
+        "count": 3118,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 456.160714,
+        "mean": 3221.015673,
+        "p75": 6503.294643,
+        "p95": 11572.43125,
+        "max": 14351.125,
+        "std": 4118.576051
+      },
+      "ac_power": {
+        "count": 3118,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 44.123214,
+        "mean": 314.967354,
+        "p75": 636.95,
+        "p95": 1129.026875,
+        "max": 1399.225,
+        "std": 402.37379
+      },
+      "daytime_ac_power_median": 624.1875,
+      "daytime_ac_power_p95": 1221.7171,
+      "median_ac_per_irradiance": 1381.5104
+    },
+    "4135001:7JYdWkrLSPkdwr4": {
+      "plant_id": "4135001",
+      "inverter_id": "7JYdWkrLSPkdwr4",
+      "row_count": 3133,
+      "zero_ac_rows": 1455,
+      "daytime_zero_ac_rows": 0,
+      "dc_power": {
+        "count": 3133,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 438.571429,
+        "mean": 3132.891955,
+        "p75": 6309.0,
+        "p95": 11301.45,
+        "max": 14204.0,
+        "std": 4014.963827
+      },
+      "ac_power": {
+        "count": 3133,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 42.428571,
+        "mean": 306.385671,
+        "p75": 618.071429,
+        "p95": 1103.385714,
+        "max": 1384.871429,
+        "std": 392.30024
+      },
+      "daytime_ac_power_median": 600.9,
+      "daytime_ac_power_p95": 1195.2964,
+      "median_ac_per_irradiance": 1345.9517
+    },
+    "4135001:McdE0feGgRqW7Ca": {
+      "plant_id": "4135001",
+      "inverter_id": "McdE0feGgRqW7Ca",
+      "row_count": 3124,
+      "zero_ac_rows": 1448,
+      "daytime_zero_ac_rows": 3,
+      "dc_power": {
+        "count": 3124,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 439.571429,
+        "mean": 3211.307245,
+        "p75": 6506.245536,
+        "p95": 11602.204465,
+        "max": 14418.42857,
+        "std": 4117.113844
+      },
+      "ac_power": {
+        "count": 3124,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 42.502679,
+        "mean": 314.046321,
+        "p75": 637.363393,
+        "p95": 1132.042053,
+        "max": 1405.8,
+        "std": 402.278537
+      },
+      "daytime_ac_power_median": 621.5964,
+      "daytime_ac_power_p95": 1204.6029,
+      "median_ac_per_irradiance": 1389.3704
+    },
+    "4135001:VHMLBKoKgIrUVDU": {
+      "plant_id": "4135001",
+      "inverter_id": "VHMLBKoKgIrUVDU",
+      "row_count": 3133,
+      "zero_ac_rows": 1456,
+      "daytime_zero_ac_rows": 0,
+      "dc_power": {
+        "count": 3133,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 446.714286,
+        "mean": 3210.102563,
+        "p75": 6461.571429,
+        "p95": 11601.425,
+        "max": 14299.85714,
+        "std": 4114.886897
+      },
+      "ac_power": {
+        "count": 3133,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 43.214286,
+        "mean": 313.900096,
+        "p75": 632.985714,
+        "p95": 1132.0475,
+        "max": 1394.214286,
+        "std": 402.009046
+      },
+      "daytime_ac_power_median": 619.7143,
+      "daytime_ac_power_p95": 1215.6813,
+      "median_ac_per_irradiance": 1380.5802
+    },
+    "4135001:WRmjgnKYAwPKWDb": {
+      "plant_id": "4135001",
+      "inverter_id": "WRmjgnKYAwPKWDb",
+      "row_count": 3118,
+      "zero_ac_rows": 1447,
+      "daytime_zero_ac_rows": 0,
+      "dc_power": {
+        "count": 3118,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 449.428571,
+        "mean": 3155.384433,
+        "p75": 6347.9375,
+        "p95": 11378.813393,
+        "max": 14116.25,
+        "std": 4029.070312
+      },
+      "ac_power": {
+        "count": 3118,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 43.457143,
+        "mean": 308.575465,
+        "p75": 621.86875,
+        "p95": 1110.670625,
+        "max": 1376.35,
+        "std": 393.673488
+      },
+      "daytime_ac_power_median": 610.0625,
+      "daytime_ac_power_p95": 1192.66,
+      "median_ac_per_irradiance": 1352.9208
+    },
+    "4135001:YxYtjZvoooNbGkE": {
+      "plant_id": "4135001",
+      "inverter_id": "YxYtjZvoooNbGkE",
+      "row_count": 3104,
+      "zero_ac_rows": 1429,
+      "daytime_zero_ac_rows": 0,
+      "dc_power": {
+        "count": 3104,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 480.642857,
+        "mean": 3179.49257,
+        "p75": 6408.5625,
+        "p95": 11388.35625,
+        "max": 14466.85714,
+        "std": 4050.058516
+      },
+      "ac_power": {
+        "count": 3104,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 46.478571,
+        "mean": 310.930334,
+        "p75": 627.84375,
+        "p95": 1111.631875,
+        "max": 1410.528571,
+        "std": 395.711539
+      },
+      "daytime_ac_power_median": 611.0375,
+      "daytime_ac_power_p95": 1187.5973,
+      "median_ac_per_irradiance": 1354.1894
+    },
+    "4135001:ZnxXDlPa8U1GXgE": {
+      "plant_id": "4135001",
+      "inverter_id": "ZnxXDlPa8U1GXgE",
+      "row_count": 3130,
+      "zero_ac_rows": 1454,
+      "daytime_zero_ac_rows": 0,
+      "dc_power": {
+        "count": 3130,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 438.258929,
+        "mean": 3194.059104,
+        "p75": 6463.46875,
+        "p95": 11482.941073,
+        "max": 14273.28571,
+        "std": 4092.017013
+      },
+      "ac_power": {
+        "count": 3130,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 42.379464,
+        "mean": 312.346427,
+        "p75": 632.875,
+        "p95": 1120.688125,
+        "max": 1391.642857,
+        "std": 399.791497
+      },
+      "daytime_ac_power_median": 619.5054,
+      "daytime_ac_power_p95": 1211.5006,
+      "median_ac_per_irradiance": 1373.6625
+    },
+    "4135001:ZoEaEvLYb1n2sOq": {
+      "plant_id": "4135001",
+      "inverter_id": "ZoEaEvLYb1n2sOq",
+      "row_count": 3123,
+      "zero_ac_rows": 1446,
+      "daytime_zero_ac_rows": 0,
+      "dc_power": {
+        "count": 3123,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 451.0,
+        "mean": 3139.009808,
+        "p75": 6390.392857,
+        "p95": 11286.783926,
+        "max": 14312.71429,
+        "std": 4010.701129
+      },
+      "ac_power": {
+        "count": 3123,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 43.6,
+        "mean": 306.980623,
+        "p75": 626.041071,
+        "p95": 1102.0675,
+        "max": 1395.485714,
+        "std": 391.891363
+      },
+      "daytime_ac_power_median": 610.4286,
+      "daytime_ac_power_p95": 1180.6429,
+      "median_ac_per_irradiance": 1348.8528
+    },
+    "4135001:adLQvlD726eNBSB": {
+      "plant_id": "4135001",
+      "inverter_id": "adLQvlD726eNBSB",
+      "row_count": 3119,
+      "zero_ac_rows": 1441,
+      "daytime_zero_ac_rows": 0,
+      "dc_power": {
+        "count": 3119,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 469.857143,
+        "mean": 3269.567669,
+        "p75": 6548.571428,
+        "p95": 11752.894639,
+        "max": 14416.14286,
+        "std": 4175.815364
+      },
+      "ac_power": {
+        "count": 3119,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 45.4,
+        "mean": 319.693862,
+        "p75": 640.792857,
+        "p95": 1146.987143,
+        "max": 1405.585714,
+        "std": 407.92056
+      },
+      "daytime_ac_power_median": 626.7804,
+      "daytime_ac_power_p95": 1235.1156,
+      "median_ac_per_irradiance": 1397.9048
+    },
+    "4135001:bvBOhCH3iADSZry": {
+      "plant_id": "4135001",
+      "inverter_id": "bvBOhCH3iADSZry",
+      "row_count": 3155,
+      "zero_ac_rows": 1498,
+      "daytime_zero_ac_rows": 20,
+      "dc_power": {
+        "count": 3155,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 285.0,
+        "mean": 2828.998291,
+        "p75": 5708.5625,
+        "p95": 10421.014289,
+        "max": 12976.0,
+        "std": 3698.531647
+      },
+      "ac_power": {
+        "count": 3155,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 27.514286,
+        "mean": 276.778938,
+        "p75": 559.43125,
+        "p95": 1018.004285,
+        "max": 1265.157143,
+        "std": 361.579929
+      },
+      "daytime_ac_power_median": 544.0357,
+      "daytime_ac_power_p95": 1100.7021,
+      "median_ac_per_irradiance": 1252.6718
+    },
+    "4135001:iCRJl6heRkivqQ3": {
+      "plant_id": "4135001",
+      "inverter_id": "iCRJl6heRkivqQ3",
+      "row_count": 3125,
+      "zero_ac_rows": 1449,
+      "daytime_zero_ac_rows": 0,
+      "dc_power": {
+        "count": 3125,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 442.285714,
+        "mean": 3196.074675,
+        "p75": 6524.0,
+        "p95": 11422.314286,
+        "max": 14436.28571,
+        "std": 4087.526979
+      },
+      "ac_power": {
+        "count": 3125,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 42.742857,
+        "mean": 312.54032,
+        "p75": 639.057143,
+        "p95": 1114.594286,
+        "max": 1407.542857,
+        "std": 399.354809
+      },
+      "daytime_ac_power_median": 623.7143,
+      "daytime_ac_power_p95": 1202.1521,
+      "median_ac_per_irradiance": 1372.6438
+    },
+    "4135001:ih0vzX44oOqAx2f": {
+      "plant_id": "4135001",
+      "inverter_id": "ih0vzX44oOqAx2f",
+      "row_count": 3130,
+      "zero_ac_rows": 1451,
+      "daytime_zero_ac_rows": 1,
+      "dc_power": {
+        "count": 3130,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 428.571429,
+        "mean": 3097.714161,
+        "p75": 6258.145833,
+        "p95": 11145.81875,
+        "max": 14126.42857,
+        "std": 3971.122441
+      },
+      "ac_power": {
+        "count": 3130,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 41.45,
+        "mean": 302.962438,
+        "p75": 613.096875,
+        "p95": 1088.417143,
+        "max": 1377.314286,
+        "std": 388.040381
+      },
+      "daytime_ac_power_median": 600.5,
+      "daytime_ac_power_p95": 1165.7848,
+      "median_ac_per_irradiance": 1339.3054
+    },
+    "4135001:pkci93gMrogZuBj": {
+      "plant_id": "4135001",
+      "inverter_id": "pkci93gMrogZuBj",
+      "row_count": 3125,
+      "zero_ac_rows": 1447,
+      "daytime_zero_ac_rows": 0,
+      "dc_power": {
+        "count": 3125,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 439.714286,
+        "mean": 3166.599439,
+        "p75": 6421.375,
+        "p95": 11292.514286,
+        "max": 14149.875,
+        "std": 4042.101194
+      },
+      "ac_power": {
+        "count": 3125,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 42.528571,
+        "mean": 309.670213,
+        "p75": 629.0625,
+        "p95": 1101.997143,
+        "max": 1379.625,
+        "std": 394.942694
+      },
+      "daytime_ac_power_median": 606.9116,
+      "daytime_ac_power_p95": 1191.3143,
+      "median_ac_per_irradiance": 1369.9359
+    },
+    "4135001:rGa61gmuvPhdLxV": {
+      "plant_id": "4135001",
+      "inverter_id": "rGa61gmuvPhdLxV",
+      "row_count": 3124,
+      "zero_ac_rows": 1445,
+      "daytime_zero_ac_rows": 0,
+      "dc_power": {
+        "count": 3124,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 445.830357,
+        "mean": 3163.240929,
+        "p75": 6414.3125,
+        "p95": 11369.325,
+        "max": 14285.71429,
+        "std": 4040.112422
+      },
+      "ac_power": {
+        "count": 3124,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 43.10625,
+        "mean": 309.345658,
+        "p75": 628.3875,
+        "p95": 1109.451875,
+        "max": 1392.842857,
+        "std": 394.75037
+      },
+      "daytime_ac_power_median": 610.2357,
+      "daytime_ac_power_p95": 1186.1116,
+      "median_ac_per_irradiance": 1367.2423
+    },
+    "4135001:sjndEbLyjtCKgGv": {
+      "plant_id": "4135001",
+      "inverter_id": "sjndEbLyjtCKgGv",
+      "row_count": 3124,
+      "zero_ac_rows": 1450,
+      "daytime_zero_ac_rows": 3,
+      "dc_power": {
+        "count": 3124,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 431.75,
+        "mean": 3148.27045,
+        "p75": 6382.575893,
+        "p95": 11273.635715,
+        "max": 14357.42857,
+        "std": 4028.665755
+      },
+      "ac_power": {
+        "count": 3124,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 41.75,
+        "mean": 307.912265,
+        "p75": 625.255804,
+        "p95": 1100.521875,
+        "max": 1399.842857,
+        "std": 393.687601
+      },
+      "daytime_ac_power_median": 610.5812,
+      "daytime_ac_power_p95": 1178.685,
+      "median_ac_per_irradiance": 1363.8531
+    },
+    "4135001:uHbuxQJl8lW7ozc": {
+      "plant_id": "4135001",
+      "inverter_id": "uHbuxQJl8lW7ozc",
+      "row_count": 3125,
+      "zero_ac_rows": 1448,
+      "daytime_zero_ac_rows": 0,
+      "dc_power": {
+        "count": 3125,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 448.571429,
+        "mean": 3195.31608,
+        "p75": 6509.333333,
+        "p95": 11432.742858,
+        "max": 14125.625,
+        "std": 4077.234652
+      },
+      "ac_power": {
+        "count": 3125,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 43.385714,
+        "mean": 312.467844,
+        "p75": 637.533333,
+        "p95": 1115.557143,
+        "max": 1377.25,
+        "std": 398.359247
+      },
+      "daytime_ac_power_median": 616.7875,
+      "daytime_ac_power_p95": 1194.2986,
+      "median_ac_per_irradiance": 1380.6912
+    },
+    "4135001:wCURE6d3bPkepu2": {
+      "plant_id": "4135001",
+      "inverter_id": "wCURE6d3bPkepu2",
+      "row_count": 3126,
+      "zero_ac_rows": 1451,
+      "daytime_zero_ac_rows": 5,
+      "dc_power": {
+        "count": 3126,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 433.446429,
+        "mean": 3170.704424,
+        "p75": 6429.214286,
+        "p95": 11510.419643,
+        "max": 14471.125,
+        "std": 4081.628327
+      },
+      "ac_power": {
+        "count": 3126,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 41.916071,
+        "mean": 310.064044,
+        "p75": 629.838393,
+        "p95": 1123.705804,
+        "max": 1410.95,
+        "std": 398.780301
+      },
+      "daytime_ac_power_median": 611.4625,
+      "daytime_ac_power_p95": 1196.8743,
+      "median_ac_per_irradiance": 1363.5498
+    },
+    "4135001:z9Y9gH1T5YWrNuG": {
+      "plant_id": "4135001",
+      "inverter_id": "z9Y9gH1T5YWrNuG",
+      "row_count": 3126,
+      "zero_ac_rows": 1455,
+      "daytime_zero_ac_rows": 7,
+      "dc_power": {
+        "count": 3126,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 414.0,
+        "mean": 3134.037738,
+        "p75": 6352.535714,
+        "p95": 11357.205355,
+        "max": 14370.5,
+        "std": 4028.058883
+      },
+      "ac_power": {
+        "count": 3126,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 40.021429,
+        "mean": 306.492026,
+        "p75": 622.317857,
+        "p95": 1108.586607,
+        "max": 1401.125,
+        "std": 393.57099
+      },
+      "daytime_ac_power_median": 603.175,
+      "daytime_ac_power_p95": 1190.1,
+      "median_ac_per_irradiance": 1358.987
+    },
+    "4135001:zBIq5rxdHJRwDNY": {
+      "plant_id": "4135001",
+      "inverter_id": "zBIq5rxdHJRwDNY",
+      "row_count": 3119,
+      "zero_ac_rows": 1445,
+      "daytime_zero_ac_rows": 3,
+      "dc_power": {
+        "count": 3119,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 441.428571,
+        "mean": 3148.590013,
+        "p75": 6395.142857,
+        "p95": 11129.680357,
+        "max": 14289.57143,
+        "std": 4024.500149
+      },
+      "ac_power": {
+        "count": 3119,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 42.685714,
+        "mean": 307.925344,
+        "p75": 626.485714,
+        "p95": 1086.683571,
+        "max": 1393.242857,
+        "std": 393.246025
+      },
+      "daytime_ac_power_median": 608.8786,
+      "daytime_ac_power_p95": 1176.5407,
+      "median_ac_per_irradiance": 1359.0652
+    },
+    "4135001:zVJPv84UY57bAof": {
+      "plant_id": "4135001",
+      "inverter_id": "zVJPv84UY57bAof",
+      "row_count": 3124,
+      "zero_ac_rows": 1449,
+      "daytime_zero_ac_rows": 2,
+      "dc_power": {
+        "count": 3124,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 440.125,
+        "mean": 3187.236622,
+        "p75": 6468.571429,
+        "p95": 11418.55714,
+        "max": 14329.14286,
+        "std": 4080.647086
+      },
+      "ac_power": {
+        "count": 3124,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 42.55,
+        "mean": 311.676665,
+        "p75": 633.603571,
+        "p95": 1114.355268,
+        "max": 1397.085714,
+        "std": 398.685362
+      },
+      "daytime_ac_power_median": 612.6188,
+      "daytime_ac_power_p95": 1199.1857,
+      "median_ac_per_irradiance": 1375.1218
+    },
+    "4136001:4UPUqMRk7TRMgml": {
+      "plant_id": "4136001",
+      "inverter_id": "4UPUqMRk7TRMgml",
+      "row_count": 3195,
+      "zero_ac_rows": 1625,
+      "daytime_zero_ac_rows": 125,
+      "dc_power": {
+        "count": 3195,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 0.0,
+        "mean": 277.760524,
+        "p75": 506.596667,
+        "p95": 1166.645,
+        "max": 1419.84,
+        "std": 401.577356
+      },
+      "ac_power": {
+        "count": 3195,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 0.0,
+        "mean": 271.576886,
+        "p75": 496.31,
+        "p95": 1138.342857,
+        "max": 1384.346667,
+        "std": 392.284959
+      },
+      "daytime_ac_power_median": 500.5786,
+      "daytime_ac_power_p95": 1226.67,
+      "median_ac_per_irradiance": 1409.6276
+    },
+    "4136001:81aHJ1q11NBPMrL": {
+      "plant_id": "4136001",
+      "inverter_id": "81aHJ1q11NBPMrL",
+      "row_count": 3259,
+      "zero_ac_rows": 1801,
+      "daytime_zero_ac_rows": 247,
+      "dc_power": {
+        "count": 3259,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 0.0,
+        "mean": 230.796317,
+        "p75": 411.333333,
+        "p95": 1068.315333,
+        "max": 1382.206667,
+        "std": 360.396646
+      },
+      "ac_power": {
+        "count": 3259,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 0.0,
+        "mean": 225.728343,
+        "p75": 404.096667,
+        "p95": 1043.53,
+        "max": 1347.66,
+        "std": 352.191153
+      },
+      "daytime_ac_power_median": 410.1067,
+      "daytime_ac_power_p95": 1166.8967,
+      "median_ac_per_irradiance": 1347.3517
+    },
+    "4136001:9kRcWv60rDACzjR": {
+      "plant_id": "4136001",
+      "inverter_id": "9kRcWv60rDACzjR",
+      "row_count": 3259,
+      "zero_ac_rows": 1737,
+      "daytime_zero_ac_rows": 207,
+      "dc_power": {
+        "count": 3259,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 0.0,
+        "mean": 244.653027,
+        "p75": 449.16881,
+        "p95": 1095.578,
+        "max": 1396.586667,
+        "std": 369.796466
+      },
+      "ac_power": {
+        "count": 3259,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 0.0,
+        "mean": 239.281783,
+        "p75": 440.860714,
+        "p95": 1070.568762,
+        "max": 1361.666667,
+        "std": 361.384153
+      },
+      "daytime_ac_power_median": 442.2333,
+      "daytime_ac_power_p95": 1173.334,
+      "median_ac_per_irradiance": 1350.2878
+    },
+    "4136001:Et9kgGMDl729KT4": {
+      "plant_id": "4136001",
+      "inverter_id": "Et9kgGMDl729KT4",
+      "row_count": 3195,
+      "zero_ac_rows": 1810,
+      "daytime_zero_ac_rows": 305,
+      "dc_power": {
+        "count": 3195,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 0.0,
+        "mean": 188.230376,
+        "p75": 300.943333,
+        "p95": 907.435333,
+        "max": 1202.64,
+        "std": 306.306939
+      },
+      "ac_power": {
+        "count": 3195,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 0.0,
+        "mean": 184.230269,
+        "p75": 295.61,
+        "p95": 887.706,
+        "max": 1172.653333,
+        "std": 299.638506
+      },
+      "daytime_ac_power_median": 299.2857,
+      "daytime_ac_power_p95": 1007.2467,
+      "median_ac_per_irradiance": 1228.7928
+    },
+    "4136001:IQ2d7wF4YD8zU1Q": {
+      "plant_id": "4136001",
+      "inverter_id": "IQ2d7wF4YD8zU1Q",
+      "row_count": 2355,
+      "zero_ac_rows": 1133,
+      "daytime_zero_ac_rows": 23,
+      "dc_power": {
+        "count": 2355,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 15.16,
+        "mean": 285.525112,
+        "p75": 522.156667,
+        "p95": 1166.635333,
+        "max": 1418.928571,
+        "std": 397.457073
+      },
+      "ac_power": {
+        "count": 2355,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 14.633333,
+        "mean": 279.190055,
+        "p75": 511.96,
+        "p95": 1138.366667,
+        "max": 1383.457143,
+        "std": 388.267326
+      },
+      "daytime_ac_power_median": 519.8,
+      "daytime_ac_power_p95": 1220.8181,
+      "median_ac_per_irradiance": 1440.735
+    },
+    "4136001:LYwnQax7tkwH5Cb": {
+      "plant_id": "4136001",
+      "inverter_id": "LYwnQax7tkwH5Cb",
+      "row_count": 3259,
+      "zero_ac_rows": 1851,
+      "daytime_zero_ac_rows": 318,
+      "dc_power": {
+        "count": 3259,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 0.0,
+        "mean": 196.286078,
+        "p75": 327.923333,
+        "p95": 922.982,
+        "max": 1297.74,
+        "std": 316.257367
+      },
+      "ac_power": {
+        "count": 3259,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 0.0,
+        "mean": 192.090443,
+        "p75": 322.213333,
+        "p95": 902.772667,
+        "max": 1265.666667,
+        "std": 309.319904
+      },
+      "daytime_ac_power_median": 326.6,
+      "daytime_ac_power_p95": 1025.2194,
+      "median_ac_per_irradiance": 1304.8343
+    },
+    "4136001:LlT2YUhhzqhg5Sw": {
+      "plant_id": "4136001",
+      "inverter_id": "LlT2YUhhzqhg5Sw",
+      "row_count": 3259,
+      "zero_ac_rows": 1732,
+      "daytime_zero_ac_rows": 199,
+      "dc_power": {
+        "count": 3259,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 0.0,
+        "mean": 245.493296,
+        "p75": 450.855952,
+        "p95": 1094.754714,
+        "max": 1372.46,
+        "std": 369.286436
+      },
+      "ac_power": {
+        "count": 3259,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 0.0,
+        "mean": 240.110947,
+        "p75": 442.542381,
+        "p95": 1069.100619,
+        "max": 1338.346667,
+        "std": 360.900449
+      },
+      "daytime_ac_power_median": 443.1643,
+      "daytime_ac_power_p95": 1167.8779,
+      "median_ac_per_irradiance": 1343.122
+    },
+    "4136001:Mx2yZCDsyf6DPfv": {
+      "plant_id": "4136001",
+      "inverter_id": "Mx2yZCDsyf6DPfv",
+      "row_count": 3195,
+      "zero_ac_rows": 1607,
+      "daytime_zero_ac_rows": 107,
+      "dc_power": {
+        "count": 3195,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 0.0,
+        "mean": 285.01323,
+        "p75": 528.014286,
+        "p95": 1177.648,
+        "max": 1412.466667,
+        "std": 406.353988
+      },
+      "ac_power": {
+        "count": 3195,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 0.0,
+        "mean": 278.659553,
+        "p75": 517.635714,
+        "p95": 1148.368,
+        "max": 1377.153333,
+        "std": 396.937829
+      },
+      "daytime_ac_power_median": 521.1,
+      "daytime_ac_power_p95": 1232.36,
+      "median_ac_per_irradiance": 1401.2849
+    },
+    "4136001:NgDl19wMapZy17u": {
+      "plant_id": "4136001",
+      "inverter_id": "NgDl19wMapZy17u",
+      "row_count": 2355,
+      "zero_ac_rows": 1147,
+      "daytime_zero_ac_rows": 35,
+      "dc_power": {
+        "count": 2355,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 9.22,
+        "mean": 273.522084,
+        "p75": 501.346667,
+        "p95": 1127.276,
+        "max": 1406.114286,
+        "std": 384.753485
+      },
+      "ac_power": {
+        "count": 2355,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 8.871429,
+        "mean": 267.485098,
+        "p75": 491.51,
+        "p95": 1100.86,
+        "max": 1370.957143,
+        "std": 375.913398
+      },
+      "daytime_ac_power_median": 497.9967,
+      "daytime_ac_power_p95": 1197.941,
+      "median_ac_per_irradiance": 1416.2544
+    },
+    "4136001:PeE6FRyGXUgsRhN": {
+      "plant_id": "4136001",
+      "inverter_id": "PeE6FRyGXUgsRhN",
+      "row_count": 3259,
+      "zero_ac_rows": 1714,
+      "daytime_zero_ac_rows": 179,
+      "dc_power": {
+        "count": 3259,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 0.0,
+        "mean": 248.689407,
+        "p75": 454.096667,
+        "p95": 1091.947476,
+        "max": 1382.086667,
+        "std": 371.166779
+      },
+      "ac_power": {
+        "count": 3259,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 0.0,
+        "mean": 243.223341,
+        "p75": 445.326667,
+        "p95": 1066.871333,
+        "max": 1347.526667,
+        "std": 362.711619
+      },
+      "daytime_ac_power_median": 447.0533,
+      "daytime_ac_power_p95": 1164.5136,
+      "median_ac_per_irradiance": 1330.3144
+    },
+    "4136001:Qf4GUc1pJu5T6c6": {
+      "plant_id": "4136001",
+      "inverter_id": "Qf4GUc1pJu5T6c6",
+      "row_count": 3195,
+      "zero_ac_rows": 1630,
+      "daytime_zero_ac_rows": 123,
+      "dc_power": {
+        "count": 3195,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 0.0,
+        "mean": 278.746893,
+        "p75": 506.81,
+        "p95": 1175.79,
+        "max": 1404.513333,
+        "std": 402.83417
+      },
+      "ac_power": {
+        "count": 3195,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 0.0,
+        "mean": 272.536981,
+        "p75": 496.926667,
+        "p95": 1147.120286,
+        "max": 1369.393333,
+        "std": 393.503737
+      },
+      "daytime_ac_power_median": 499.1,
+      "daytime_ac_power_p95": 1232.2181,
+      "median_ac_per_irradiance": 1399.3995
+    },
+    "4136001:Quc1TzYxW2pYoWX": {
+      "plant_id": "4136001",
+      "inverter_id": "Quc1TzYxW2pYoWX",
+      "row_count": 3195,
+      "zero_ac_rows": 1788,
+      "daytime_zero_ac_rows": 279,
+      "dc_power": {
+        "count": 3195,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 0.0,
+        "mean": 173.254729,
+        "p75": 290.948571,
+        "p95": 809.143333,
+        "max": 1236.633333,
+        "std": 275.321579
+      },
+      "ac_power": {
+        "count": 3195,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 0.0,
+        "mean": 169.644735,
+        "p75": 285.540476,
+        "p95": 791.954,
+        "max": 1205.706667,
+        "std": 269.517028
+      },
+      "daytime_ac_power_median": 288.3333,
+      "daytime_ac_power_p95": 895.05,
+      "median_ac_per_irradiance": 1088.6476
+    },
+    "4136001:V94E5Ben1TlhnDV": {
+      "plant_id": "4136001",
+      "inverter_id": "V94E5Ben1TlhnDV",
+      "row_count": 3259,
+      "zero_ac_rows": 1705,
+      "daytime_zero_ac_rows": 170,
+      "dc_power": {
+        "count": 3259,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 0.0,
+        "mean": 262.158843,
+        "p75": 483.786667,
+        "p95": 1152.077333,
+        "max": 1367.06,
+        "std": 389.024028
+      },
+      "ac_power": {
+        "count": 3259,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 0.0,
+        "mean": 256.34969,
+        "p75": 474.686667,
+        "p95": 1124.576,
+        "max": 1333.066667,
+        "std": 380.071741
+      },
+      "daytime_ac_power_median": 476.4,
+      "daytime_ac_power_p95": 1213.8937,
+      "median_ac_per_irradiance": 1366.7188
+    },
+    "4136001:WcxssY2VbP4hApt": {
+      "plant_id": "4136001",
+      "inverter_id": "WcxssY2VbP4hApt",
+      "row_count": 3259,
+      "zero_ac_rows": 1753,
+      "daytime_zero_ac_rows": 207,
+      "dc_power": {
+        "count": 3259,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 0.0,
+        "mean": 245.274699,
+        "p75": 441.188095,
+        "p95": 1131.26519,
+        "max": 1398.48,
+        "std": 375.893748
+      },
+      "ac_power": {
+        "count": 3259,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 0.0,
+        "mean": 239.830791,
+        "p75": 433.152143,
+        "p95": 1104.525,
+        "max": 1363.513333,
+        "std": 367.224445
+      },
+      "daytime_ac_power_median": 435.8214,
+      "daytime_ac_power_p95": 1209.9576,
+      "median_ac_per_irradiance": 1380.1234
+    },
+    "4136001:mqwcsP2rE7J0TFp": {
+      "plant_id": "4136001",
+      "inverter_id": "mqwcsP2rE7J0TFp",
+      "row_count": 2355,
+      "zero_ac_rows": 1139,
+      "daytime_zero_ac_rows": 30,
+      "dc_power": {
+        "count": 2355,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 13.046667,
+        "mean": 275.701451,
+        "p75": 501.766667,
+        "p95": 1131.707333,
+        "max": 1407.22,
+        "std": 384.9374
+      },
+      "ac_power": {
+        "count": 2355,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 12.586667,
+        "mean": 269.615561,
+        "p75": 492.04,
+        "p95": 1105.184,
+        "max": 1372.02,
+        "std": 376.096833
+      },
+      "daytime_ac_power_median": 501.7167,
+      "daytime_ac_power_p95": 1197.3733,
+      "median_ac_per_irradiance": 1417.7995
+    },
+    "4136001:oZ35aAeoifZaQzV": {
+      "plant_id": "4136001",
+      "inverter_id": "oZ35aAeoifZaQzV",
+      "row_count": 3195,
+      "zero_ac_rows": 1638,
+      "daytime_zero_ac_rows": 134,
+      "dc_power": {
+        "count": 3195,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 0.0,
+        "mean": 277.04284,
+        "p75": 509.146667,
+        "p95": 1173.72481,
+        "max": 1420.933333,
+        "std": 401.83337
+      },
+      "ac_power": {
+        "count": 3195,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 0.0,
+        "mean": 270.871922,
+        "p75": 499.006667,
+        "p95": 1144.503476,
+        "max": 1385.42,
+        "std": 392.52944
+      },
+      "daytime_ac_power_median": 500.4267,
+      "daytime_ac_power_p95": 1238.2602,
+      "median_ac_per_irradiance": 1406.7718
+    },
+    "4136001:oZZkBaNadn6DNKz": {
+      "plant_id": "4136001",
+      "inverter_id": "oZZkBaNadn6DNKz",
+      "row_count": 3259,
+      "zero_ac_rows": 1709,
+      "daytime_zero_ac_rows": 179,
+      "dc_power": {
+        "count": 3259,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 0.0,
+        "mean": 255.921141,
+        "p75": 473.403333,
+        "p95": 1108.647714,
+        "max": 1406.433333,
+        "std": 380.58391
+      },
+      "ac_power": {
+        "count": 3259,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 0.0,
+        "mean": 250.272445,
+        "p75": 464.42,
+        "p95": 1082.366,
+        "max": 1371.28,
+        "std": 371.871202
+      },
+      "daytime_ac_power_median": 468.2667,
+      "daytime_ac_power_p95": 1195.42,
+      "median_ac_per_irradiance": 1375.1676
+    },
+    "4136001:q49J1IKaHRwDQnt": {
+      "plant_id": "4136001",
+      "inverter_id": "q49J1IKaHRwDQnt",
+      "row_count": 3259,
+      "zero_ac_rows": 1776,
+      "daytime_zero_ac_rows": 239,
+      "dc_power": {
+        "count": 3259,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 0.0,
+        "mean": 226.161981,
+        "p75": 403.023333,
+        "p95": 1018.897333,
+        "max": 1359.626667,
+        "std": 348.778224
+      },
+      "ac_power": {
+        "count": 3259,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 0.0,
+        "mean": 221.252177,
+        "p75": 395.973333,
+        "p95": 996.159333,
+        "max": 1325.833333,
+        "std": 340.959752
+      },
+      "daytime_ac_power_median": 401.6933,
+      "daytime_ac_power_p95": 1120.968,
+      "median_ac_per_irradiance": 1329.7841
+    },
+    "4136001:rrq4fwE8jgrTyWY": {
+      "plant_id": "4136001",
+      "inverter_id": "rrq4fwE8jgrTyWY",
+      "row_count": 3259,
+      "zero_ac_rows": 1804,
+      "daytime_zero_ac_rows": 267,
+      "dc_power": {
+        "count": 3259,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 0.0,
+        "mean": 209.158443,
+        "p75": 356.54,
+        "p95": 965.325333,
+        "max": 1414.12,
+        "std": 329.58996
+      },
+      "ac_power": {
+        "count": 3259,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 0.0,
+        "mean": 204.66473,
+        "p75": 349.926667,
+        "p95": 944.036667,
+        "max": 1378.766667,
+        "std": 322.299061
+      },
+      "daytime_ac_power_median": 352.96,
+      "daytime_ac_power_p95": 1091.5287,
+      "median_ac_per_irradiance": 1293.1249
+    },
+    "4136001:vOuJvMaM2sgwLmb": {
+      "plant_id": "4136001",
+      "inverter_id": "vOuJvMaM2sgwLmb",
+      "row_count": 3259,
+      "zero_ac_rows": 1694,
+      "daytime_zero_ac_rows": 166,
+      "dc_power": {
+        "count": 3259,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 0.0,
+        "mean": 262.096623,
+        "p75": 483.383333,
+        "p95": 1144.95,
+        "max": 1327.486667,
+        "std": 386.441079
+      },
+      "ac_power": {
+        "count": 3259,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 0.0,
+        "mean": 256.217292,
+        "p75": 473.95,
+        "p95": 1116.422667,
+        "max": 1294.3,
+        "std": 377.408735
+      },
+      "daytime_ac_power_median": 475.9933,
+      "daytime_ac_power_p95": 1209.166,
+      "median_ac_per_irradiance": 1382.7994
+    },
+    "4136001:xMbIugepa2P7lBB": {
+      "plant_id": "4136001",
+      "inverter_id": "xMbIugepa2P7lBB",
+      "row_count": 2355,
+      "zero_ac_rows": 1132,
+      "daytime_zero_ac_rows": 23,
+      "dc_power": {
+        "count": 2355,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 15.34,
+        "mean": 280.712467,
+        "p75": 515.713333,
+        "p95": 1148.128667,
+        "max": 1408.86,
+        "std": 390.644756
+      },
+      "ac_power": {
+        "count": 2355,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 14.8,
+        "mean": 274.504768,
+        "p75": 505.55,
+        "p95": 1120.685333,
+        "max": 1373.653333,
+        "std": 381.644934
+      },
+      "daytime_ac_power_median": 509.9476,
+      "daytime_ac_power_p95": 1198.0136,
+      "median_ac_per_irradiance": 1418.6122
+    },
+    "4136001:xoJJ8DcxJEcupym": {
+      "plant_id": "4136001",
+      "inverter_id": "xoJJ8DcxJEcupym",
+      "row_count": 3259,
+      "zero_ac_rows": 1737,
+      "daytime_zero_ac_rows": 204,
+      "dc_power": {
+        "count": 3259,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 0.0,
+        "mean": 240.926951,
+        "p75": 432.428095,
+        "p95": 1074.928429,
+        "max": 1406.166667,
+        "std": 363.569002
+      },
+      "ac_power": {
+        "count": 3259,
+        "missing": 0,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 0.0,
+        "mean": 235.634459,
+        "p75": 424.209762,
+        "p95": 1049.276667,
+        "max": 1371.013333,
+        "std": 355.299743
+      },
+      "daytime_ac_power_median": 428.16,
+      "daytime_ac_power_p95": 1158.248,
+      "median_ac_per_irradiance": 1345.6461
+    }
+  }
+}

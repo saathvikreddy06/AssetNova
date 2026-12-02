@@ -1,0 +1,967 @@
+{
+  "evaluation_type": "unlabeled_operational_monitoring",
+  "supervised_metrics_omitted_reason": "Dataset has is_fault_labeled=False (no confirmed ground-truth fault labels); accuracy, precision, recall, and F1 cannot be honestly computed.",
+  "validation_threshold_tuning": {
+    "tuning_split": "validation_only",
+    "target_max_alert_rate": 0.035,
+    "validation_rule_anomaly_count": 1079,
+    "selected_quantile": 97.0,
+    "selected_threshold": 0.568303,
+    "candidates": [
+      {
+        "quantile": 95.0,
+        "threshold": 0.518986,
+        "validation_statistical_anomaly_count": 1076,
+        "validation_statistical_anomaly_rate": 0.050009,
+        "validation_rule_capture_rate": 0.453197,
+        "within_target_alert_budget": false
+      },
+      {
+        "quantile": 97.0,
+        "threshold": 0.568303,
+        "validation_statistical_anomaly_count": 646,
+        "validation_statistical_anomaly_rate": 0.030024,
+        "validation_rule_capture_rate": 0.282669,
+        "within_target_alert_budget": true
+      },
+      {
+        "quantile": 98.0,
+        "threshold": 0.617921,
+        "validation_statistical_anomaly_count": 431,
+        "validation_statistical_anomaly_rate": 0.020032,
+        "validation_rule_capture_rate": 0.202039,
+        "within_target_alert_budget": true
+      },
+      {
+        "quantile": 98.5,
+        "threshold": 0.661575,
+        "validation_statistical_anomaly_count": 323,
+        "validation_statistical_anomaly_rate": 0.015012,
+        "validation_rule_capture_rate": 0.167748,
+        "within_target_alert_budget": true
+      },
+      {
+        "quantile": 99.0,
+        "threshold": 0.710879,
+        "validation_statistical_anomaly_count": 216,
+        "validation_statistical_anomaly_rate": 0.010039,
+        "validation_rule_capture_rate": 0.113068,
+        "within_target_alert_budget": true
+      }
+    ]
+  },
+  "overall": {
+    "rows": 136476,
+    "total_anomalies": 11373,
+    "total_anomaly_rate_pct": 8.3333,
+    "statistical_anomalies": 6698,
+    "statistical_anomaly_rate_pct": 4.9078,
+    "rule_anomalies": 7020,
+    "rule_anomaly_rate_pct": 5.1438,
+    "overlap_rule_and_statistical": 2345,
+    "rule_only": 4675,
+    "statistical_only": 4353,
+    "rule_capture_by_isolation_forest_pct": 33.4,
+    "severity_distribution": {
+      "critical": 2510,
+      "high": 1418,
+      "low": 2786,
+      "medium": 4659,
+      "none": 125103
+    },
+    "mean_anomaly_score": 0.238012,
+    "p95_anomaly_score": 0.566146
+  },
+  "by_split": {
+    "test": {
+      "rows": 21516,
+      "total_anomalies": 1614,
+      "total_anomaly_rate_pct": 7.5014,
+      "statistical_anomalies": 1053,
+      "statistical_anomaly_rate_pct": 4.894,
+      "rule_anomalies": 1025,
+      "rule_anomaly_rate_pct": 4.7639,
+      "overlap_rule_and_statistical": 464,
+      "rule_only": 561,
+      "statistical_only": 589,
+      "rule_capture_by_isolation_forest_pct": 45.27,
+      "severity_distribution": {
+        "critical": 267,
+        "high": 269,
+        "low": 445,
+        "medium": 633,
+        "none": 19902
+      },
+      "mean_anomaly_score": 0.228742,
+      "p95_anomaly_score": 0.565387
+    },
+    "train": {
+      "rows": 93444,
+      "total_anomalies": 8339,
+      "total_anomaly_rate_pct": 8.9241,
+      "statistical_anomalies": 4999,
+      "statistical_anomaly_rate_pct": 5.3497,
+      "rule_anomalies": 4916,
+      "rule_anomaly_rate_pct": 5.2609,
+      "overlap_rule_and_statistical": 1576,
+      "rule_only": 3340,
+      "statistical_only": 3423,
+      "rule_capture_by_isolation_forest_pct": 32.06,
+      "severity_distribution": {
+        "critical": 1922,
+        "high": 957,
+        "low": 2109,
+        "medium": 3351,
+        "none": 85105
+      },
+      "mean_anomaly_score": 0.243435,
+      "p95_anomaly_score": 0.576267
+    },
+    "validation": {
+      "rows": 21516,
+      "total_anomalies": 1420,
+      "total_anomaly_rate_pct": 6.5997,
+      "statistical_anomalies": 646,
+      "statistical_anomaly_rate_pct": 3.0024,
+      "rule_anomalies": 1079,
+      "rule_anomaly_rate_pct": 5.0149,
+      "overlap_rule_and_statistical": 305,
+      "rule_only": 774,
+      "statistical_only": 341,
+      "rule_capture_by_isolation_forest_pct": 28.27,
+      "severity_distribution": {
+        "critical": 321,
+        "high": 192,
+        "low": 232,
+        "medium": 675,
+        "none": 20096
+      },
+      "mean_anomaly_score": 0.223729,
+      "p95_anomaly_score": 0.518986
+    }
+  },
+  "by_plant": {
+    "4135001": {
+      "rows": 68778,
+      "total_anomalies": 3216,
+      "total_anomaly_rate_pct": 4.6759,
+      "statistical_anomalies": 1995,
+      "statistical_anomaly_rate_pct": 2.9006,
+      "rule_anomalies": 1337,
+      "rule_anomaly_rate_pct": 1.9439,
+      "overlap_rule_and_statistical": 116,
+      "rule_only": 1221,
+      "statistical_only": 1879,
+      "rule_capture_by_isolation_forest_pct": 8.68,
+      "severity_distribution": {
+        "critical": 28,
+        "high": 38,
+        "low": 1259,
+        "medium": 1891,
+        "none": 65562
+      },
+      "mean_anomaly_score": 0.226224,
+      "p95_anomaly_score": 0.508379
+    },
+    "4136001": {
+      "rows": 67698,
+      "total_anomalies": 8157,
+      "total_anomaly_rate_pct": 12.0491,
+      "statistical_anomalies": 4703,
+      "statistical_anomaly_rate_pct": 6.947,
+      "rule_anomalies": 5683,
+      "rule_anomaly_rate_pct": 8.3946,
+      "overlap_rule_and_statistical": 2229,
+      "rule_only": 3454,
+      "statistical_only": 2474,
+      "rule_capture_by_isolation_forest_pct": 39.22,
+      "severity_distribution": {
+        "critical": 2482,
+        "high": 1380,
+        "low": 1527,
+        "medium": 2768,
+        "none": 59541
+      },
+      "mean_anomaly_score": 0.249987,
+      "p95_anomaly_score": 0.60833
+    }
+  },
+  "rule_trigger_counts": {
+    "RULE_NIGHTTIME_POWER_ANOMALY": 2831,
+    "RULE_DAYTIME_ZERO_GENERATION": 3829,
+    "RULE_SEVERE_UNDERPERFORMANCE": 338,
+    "RULE_THERMAL_OVERHEAT": 22
+  },
+  "by_inverter": {
+    "4135001:1BY6WEcLGh8j5v7": {
+      "plant_id": "4135001",
+      "inverter_id": "1BY6WEcLGh8j5v7",
+      "rows": 3154,
+      "total_anomalies": 159,
+      "anomaly_rate_pct": 5.0412,
+      "rule_anomalies": 80,
+      "statistical_anomalies": 104
+    },
+    "4135001:1IF53ai7Xc0U56Y": {
+      "plant_id": "4135001",
+      "inverter_id": "1IF53ai7Xc0U56Y",
+      "rows": 3119,
+      "total_anomalies": 158,
+      "anomaly_rate_pct": 5.0657,
+      "rule_anomalies": 60,
+      "statistical_anomalies": 100
+    },
+    "4135001:3PZuoBAID5Wc2HD": {
+      "plant_id": "4135001",
+      "inverter_id": "3PZuoBAID5Wc2HD",
+      "rows": 3118,
+      "total_anomalies": 157,
+      "anomaly_rate_pct": 5.0353,
+      "rule_anomalies": 59,
+      "statistical_anomalies": 99
+    },
+    "4135001:7JYdWkrLSPkdwr4": {
+      "plant_id": "4135001",
+      "inverter_id": "7JYdWkrLSPkdwr4",
+      "rows": 3133,
+      "total_anomalies": 146,
+      "anomaly_rate_pct": 4.6601,
+      "rule_anomalies": 58,
+      "statistical_anomalies": 89
+    },
+    "4135001:McdE0feGgRqW7Ca": {
+      "plant_id": "4135001",
+      "inverter_id": "McdE0feGgRqW7Ca",
+      "rows": 3124,
+      "total_anomalies": 160,
+      "anomaly_rate_pct": 5.1216,
+      "rule_anomalies": 63,
+      "statistical_anomalies": 103
+    },
+    "4135001:VHMLBKoKgIrUVDU": {
+      "plant_id": "4135001",
+      "inverter_id": "VHMLBKoKgIrUVDU",
+      "rows": 3133,
+      "total_anomalies": 146,
+      "anomaly_rate_pct": 4.6601,
+      "rule_anomalies": 58,
+      "statistical_anomalies": 90
+    },
+    "4135001:WRmjgnKYAwPKWDb": {
+      "plant_id": "4135001",
+      "inverter_id": "WRmjgnKYAwPKWDb",
+      "rows": 3118,
+      "total_anomalies": 156,
+      "anomaly_rate_pct": 5.0032,
+      "rule_anomalies": 58,
+      "statistical_anomalies": 99
+    },
+    "4135001:YxYtjZvoooNbGkE": {
+      "plant_id": "4135001",
+      "inverter_id": "YxYtjZvoooNbGkE",
+      "rows": 3104,
+      "total_anomalies": 140,
+      "anomaly_rate_pct": 4.5103,
+      "rule_anomalies": 57,
+      "statistical_anomalies": 85
+    },
+    "4135001:ZnxXDlPa8U1GXgE": {
+      "plant_id": "4135001",
+      "inverter_id": "ZnxXDlPa8U1GXgE",
+      "rows": 3130,
+      "total_anomalies": 148,
+      "anomaly_rate_pct": 4.7284,
+      "rule_anomalies": 57,
+      "statistical_anomalies": 93
+    },
+    "4135001:ZoEaEvLYb1n2sOq": {
+      "plant_id": "4135001",
+      "inverter_id": "ZoEaEvLYb1n2sOq",
+      "rows": 3123,
+      "total_anomalies": 133,
+      "anomaly_rate_pct": 4.2587,
+      "rule_anomalies": 57,
+      "statistical_anomalies": 79
+    },
+    "4135001:adLQvlD726eNBSB": {
+      "plant_id": "4135001",
+      "inverter_id": "adLQvlD726eNBSB",
+      "rows": 3119,
+      "total_anomalies": 168,
+      "anomaly_rate_pct": 5.3863,
+      "rule_anomalies": 61,
+      "statistical_anomalies": 109
+    },
+    "4135001:bvBOhCH3iADSZry": {
+      "plant_id": "4135001",
+      "inverter_id": "bvBOhCH3iADSZry",
+      "rows": 3155,
+      "total_anomalies": 150,
+      "anomaly_rate_pct": 4.7544,
+      "rule_anomalies": 79,
+      "statistical_anomalies": 95
+    },
+    "4135001:iCRJl6heRkivqQ3": {
+      "plant_id": "4135001",
+      "inverter_id": "iCRJl6heRkivqQ3",
+      "rows": 3125,
+      "total_anomalies": 129,
+      "anomaly_rate_pct": 4.128,
+      "rule_anomalies": 55,
+      "statistical_anomalies": 77
+    },
+    "4135001:ih0vzX44oOqAx2f": {
+      "plant_id": "4135001",
+      "inverter_id": "ih0vzX44oOqAx2f",
+      "rows": 3130,
+      "total_anomalies": 142,
+      "anomaly_rate_pct": 4.5367,
+      "rule_anomalies": 60,
+      "statistical_anomalies": 85
+    },
+    "4135001:pkci93gMrogZuBj": {
+      "plant_id": "4135001",
+      "inverter_id": "pkci93gMrogZuBj",
+      "rows": 3125,
+      "total_anomalies": 132,
+      "anomaly_rate_pct": 4.224,
+      "rule_anomalies": 55,
+      "statistical_anomalies": 79
+    },
+    "4135001:rGa61gmuvPhdLxV": {
+      "plant_id": "4135001",
+      "inverter_id": "rGa61gmuvPhdLxV",
+      "rows": 3124,
+      "total_anomalies": 126,
+      "anomaly_rate_pct": 4.0333,
+      "rule_anomalies": 53,
+      "statistical_anomalies": 74
+    },
+    "4135001:sjndEbLyjtCKgGv": {
+      "plant_id": "4135001",
+      "inverter_id": "sjndEbLyjtCKgGv",
+      "rows": 3124,
+      "total_anomalies": 128,
+      "anomaly_rate_pct": 4.0973,
+      "rule_anomalies": 62,
+      "statistical_anomalies": 73
+    },
+    "4135001:uHbuxQJl8lW7ozc": {
+      "plant_id": "4135001",
+      "inverter_id": "uHbuxQJl8lW7ozc",
+      "rows": 3125,
+      "total_anomalies": 132,
+      "anomaly_rate_pct": 4.224,
+      "rule_anomalies": 55,
+      "statistical_anomalies": 80
+    },
+    "4135001:wCURE6d3bPkepu2": {
+      "plant_id": "4135001",
+      "inverter_id": "wCURE6d3bPkepu2",
+      "rows": 3126,
+      "total_anomalies": 166,
+      "anomaly_rate_pct": 5.3103,
+      "rule_anomalies": 64,
+      "statistical_anomalies": 110
+    },
+    "4135001:z9Y9gH1T5YWrNuG": {
+      "plant_id": "4135001",
+      "inverter_id": "z9Y9gH1T5YWrNuG",
+      "rows": 3126,
+      "total_anomalies": 163,
+      "anomaly_rate_pct": 5.2143,
+      "rule_anomalies": 65,
+      "statistical_anomalies": 107
+    },
+    "4135001:zBIq5rxdHJRwDNY": {
+      "plant_id": "4135001",
+      "inverter_id": "zBIq5rxdHJRwDNY",
+      "rows": 3119,
+      "total_anomalies": 147,
+      "anomaly_rate_pct": 4.713,
+      "rule_anomalies": 64,
+      "statistical_anomalies": 88
+    },
+    "4135001:zVJPv84UY57bAof": {
+      "plant_id": "4135001",
+      "inverter_id": "zVJPv84UY57bAof",
+      "rows": 3124,
+      "total_anomalies": 130,
+      "anomaly_rate_pct": 4.1613,
+      "rule_anomalies": 57,
+      "statistical_anomalies": 77
+    },
+    "4136001:4UPUqMRk7TRMgml": {
+      "plant_id": "4136001",
+      "inverter_id": "4UPUqMRk7TRMgml",
+      "rows": 3195,
+      "total_anomalies": 291,
+      "anomaly_rate_pct": 9.108,
+      "rule_anomalies": 217,
+      "statistical_anomalies": 187
+    },
+    "4136001:81aHJ1q11NBPMrL": {
+      "plant_id": "4136001",
+      "inverter_id": "81aHJ1q11NBPMrL",
+      "rows": 3259,
+      "total_anomalies": 521,
+      "anomaly_rate_pct": 15.9865,
+      "rule_anomalies": 330,
+      "statistical_anomalies": 327
+    },
+    "4136001:9kRcWv60rDACzjR": {
+      "plant_id": "4136001",
+      "inverter_id": "9kRcWv60rDACzjR",
+      "rows": 3259,
+      "total_anomalies": 362,
+      "anomaly_rate_pct": 11.1077,
+      "rule_anomalies": 299,
+      "statistical_anomalies": 156
+    },
+    "4136001:Et9kgGMDl729KT4": {
+      "plant_id": "4136001",
+      "inverter_id": "Et9kgGMDl729KT4",
+      "rows": 3195,
+      "total_anomalies": 599,
+      "anomaly_rate_pct": 18.748,
+      "rule_anomalies": 392,
+      "statistical_anomalies": 366
+    },
+    "4136001:IQ2d7wF4YD8zU1Q": {
+      "plant_id": "4136001",
+      "inverter_id": "IQ2d7wF4YD8zU1Q",
+      "rows": 2355,
+      "total_anomalies": 156,
+      "anomaly_rate_pct": 6.6242,
+      "rule_anomalies": 93,
+      "statistical_anomalies": 98
+    },
+    "4136001:LYwnQax7tkwH5Cb": {
+      "plant_id": "4136001",
+      "inverter_id": "LYwnQax7tkwH5Cb",
+      "rows": 3259,
+      "total_anomalies": 607,
+      "anomaly_rate_pct": 18.6253,
+      "rule_anomalies": 401,
+      "statistical_anomalies": 371
+    },
+    "4136001:LlT2YUhhzqhg5Sw": {
+      "plant_id": "4136001",
+      "inverter_id": "LlT2YUhhzqhg5Sw",
+      "rows": 3259,
+      "total_anomalies": 354,
+      "anomaly_rate_pct": 10.8622,
+      "rule_anomalies": 288,
+      "statistical_anomalies": 158
+    },
+    "4136001:Mx2yZCDsyf6DPfv": {
+      "plant_id": "4136001",
+      "inverter_id": "Mx2yZCDsyf6DPfv",
+      "rows": 3195,
+      "total_anomalies": 272,
+      "anomaly_rate_pct": 8.5133,
+      "rule_anomalies": 201,
+      "statistical_anomalies": 197
+    },
+    "4136001:NgDl19wMapZy17u": {
+      "plant_id": "4136001",
+      "inverter_id": "NgDl19wMapZy17u",
+      "rows": 2355,
+      "total_anomalies": 162,
+      "anomaly_rate_pct": 6.879,
+      "rule_anomalies": 107,
+      "statistical_anomalies": 100
+    },
+    "4136001:PeE6FRyGXUgsRhN": {
+      "plant_id": "4136001",
+      "inverter_id": "PeE6FRyGXUgsRhN",
+      "rows": 3259,
+      "total_anomalies": 359,
+      "anomaly_rate_pct": 11.0156,
+      "rule_anomalies": 274,
+      "statistical_anomalies": 182
+    },
+    "4136001:Qf4GUc1pJu5T6c6": {
+      "plant_id": "4136001",
+      "inverter_id": "Qf4GUc1pJu5T6c6",
+      "rows": 3195,
+      "total_anomalies": 287,
+      "anomaly_rate_pct": 8.9828,
+      "rule_anomalies": 215,
+      "statistical_anomalies": 202
+    },
+    "4136001:Quc1TzYxW2pYoWX": {
+      "plant_id": "4136001",
+      "inverter_id": "Quc1TzYxW2pYoWX",
+      "rows": 3195,
+      "total_anomalies": 576,
+      "anomaly_rate_pct": 18.0282,
+      "rule_anomalies": 364,
+      "statistical_anomalies": 340
+    },
+    "4136001:V94E5Ben1TlhnDV": {
+      "plant_id": "4136001",
+      "inverter_id": "V94E5Ben1TlhnDV",
+      "rows": 3259,
+      "total_anomalies": 323,
+      "anomaly_rate_pct": 9.911,
+      "rule_anomalies": 269,
+      "statistical_anomalies": 160
+    },
+    "4136001:WcxssY2VbP4hApt": {
+      "plant_id": "4136001",
+      "inverter_id": "WcxssY2VbP4hApt",
+      "rows": 3259,
+      "total_anomalies": 391,
+      "anomaly_rate_pct": 11.9975,
+      "rule_anomalies": 300,
+      "statistical_anomalies": 207
+    },
+    "4136001:mqwcsP2rE7J0TFp": {
+      "plant_id": "4136001",
+      "inverter_id": "mqwcsP2rE7J0TFp",
+      "rows": 2355,
+      "total_anomalies": 160,
+      "anomaly_rate_pct": 6.7941,
+      "rule_anomalies": 103,
+      "statistical_anomalies": 96
+    },
+    "4136001:oZ35aAeoifZaQzV": {
+      "plant_id": "4136001",
+      "inverter_id": "oZ35aAeoifZaQzV",
+      "rows": 3195,
+      "total_anomalies": 298,
+      "anomaly_rate_pct": 9.3271,
+      "rule_anomalies": 230,
+      "statistical_anomalies": 216
+    },
+    "4136001:oZZkBaNadn6DNKz": {
+      "plant_id": "4136001",
+      "inverter_id": "oZZkBaNadn6DNKz",
+      "rows": 3259,
+      "total_anomalies": 357,
+      "anomaly_rate_pct": 10.9543,
+      "rule_anomalies": 278,
+      "statistical_anomalies": 171
+    },
+    "4136001:q49J1IKaHRwDQnt": {
+      "plant_id": "4136001",
+      "inverter_id": "q49J1IKaHRwDQnt",
+      "rows": 3259,
+      "total_anomalies": 552,
+      "anomaly_rate_pct": 16.9377,
+      "rule_anomalies": 322,
+      "statistical_anomalies": 312
+    },
+    "4136001:rrq4fwE8jgrTyWY": {
+      "plant_id": "4136001",
+      "inverter_id": "rrq4fwE8jgrTyWY",
+      "rows": 3259,
+      "total_anomalies": 602,
+      "anomaly_rate_pct": 18.4719,
+      "rule_anomalies": 356,
+      "statistical_anomalies": 349
+    },
+    "4136001:vOuJvMaM2sgwLmb": {
+      "plant_id": "4136001",
+      "inverter_id": "vOuJvMaM2sgwLmb",
+      "rows": 3259,
+      "total_anomalies": 318,
+      "anomaly_rate_pct": 9.7576,
+      "rule_anomalies": 258,
+      "statistical_anomalies": 149
+    },
+    "4136001:xMbIugepa2P7lBB": {
+      "plant_id": "4136001",
+      "inverter_id": "xMbIugepa2P7lBB",
+      "rows": 2355,
+      "total_anomalies": 147,
+      "anomaly_rate_pct": 6.242,
+      "rule_anomalies": 94,
+      "statistical_anomalies": 88
+    },
+    "4136001:xoJJ8DcxJEcupym": {
+      "plant_id": "4136001",
+      "inverter_id": "xoJJ8DcxJEcupym",
+      "rows": 3259,
+      "total_anomalies": 463,
+      "anomaly_rate_pct": 14.2068,
+      "rule_anomalies": 292,
+      "statistical_anomalies": 271
+    }
+  },
+  "false_positive_review_samples": [
+    {
+      "plant_id": "4136001",
+      "inverter_id": "q49J1IKaHRwDQnt",
+      "timestamp": "2020-06-10T12:15:00+00:00",
+      "split": "validation",
+      "anomaly_score": 1.0,
+      "severity": "medium",
+      "evidence": {
+        "dc_power": 1207.0867,
+        "ac_power": 1177.7133,
+        "irradiation": 0.9168,
+        "module_temperature": 57.77,
+        "baseline_ac_power": 82.1333,
+        "ac_power_baseline_ratio": 14.339,
+        "weather_context_missing": false,
+        "top_contributing_features": [
+          {
+            "feature": "ac_power_baseline_ratio",
+            "value": 14.339,
+            "z_score_vs_train": 12.191
+          },
+          {
+            "feature": "ac_power_roll_std_4",
+            "value": 502.0697,
+            "z_score_vs_train": 5.726
+          },
+          {
+            "feature": "ac_power_baseline_dev",
+            "value": 1095.58,
+            "z_score_vs_train": 5.505
+          }
+        ]
+      },
+      "explanation": "Statistical anomaly detected by Isolation Forest (score=1.000 >= threshold=0.568) with no deterministic rule violation. Primary drivers: ac_power_baseline_ratio=14.339 (z=+12.19), ac_power_roll_std_4=502.0697 (z=+5.73), ac_power_baseline_dev=1095.58 (z=+5.50). Treat as an operational review signal rather than a confirmed failure."
+    },
+    {
+      "plant_id": "4136001",
+      "inverter_id": "rrq4fwE8jgrTyWY",
+      "timestamp": "2020-06-14T12:15:00+00:00",
+      "split": "test",
+      "anomaly_score": 1.0,
+      "severity": "medium",
+      "evidence": {
+        "dc_power": 1183.8067,
+        "ac_power": 1155.1,
+        "irradiation": 0.8788,
+        "module_temperature": 49.3654,
+        "baseline_ac_power": 27.4767,
+        "ac_power_baseline_ratio": 42.0393,
+        "weather_context_missing": false,
+        "top_contributing_features": [
+          {
+            "feature": "ac_power_baseline_ratio",
+            "value": 42.0393,
+            "z_score_vs_train": 37.622
+          },
+          {
+            "feature": "ac_power_baseline_dev",
+            "value": 1127.6233,
+            "z_score_vs_train": 5.663
+          },
+          {
+            "feature": "ac_power_diff_1",
+            "value": 394.7733,
+            "z_score_vs_train": 3.13
+          }
+        ]
+      },
+      "explanation": "Statistical anomaly detected by Isolation Forest (score=1.000 >= threshold=0.568) with no deterministic rule violation. Primary drivers: ac_power_baseline_ratio=42.0393 (z=+37.62), ac_power_baseline_dev=1127.6233 (z=+5.66), ac_power_diff_1=394.7733 (z=+3.13). Treat as an operational review signal rather than a confirmed failure."
+    },
+    {
+      "plant_id": "4136001",
+      "inverter_id": "rrq4fwE8jgrTyWY",
+      "timestamp": "2020-06-14T12:45:00+00:00",
+      "split": "test",
+      "anomaly_score": 0.993212,
+      "severity": "medium",
+      "evidence": {
+        "dc_power": 1183.68,
+        "ac_power": 1154.8533,
+        "irradiation": 0.885,
+        "module_temperature": 52.8011,
+        "baseline_ac_power": 27.4767,
+        "ac_power_baseline_ratio": 42.0303,
+        "weather_context_missing": false,
+        "top_contributing_features": [
+          {
+            "feature": "ac_power_baseline_ratio",
+            "value": 42.0303,
+            "z_score_vs_train": 37.613
+          },
+          {
+            "feature": "ac_power_baseline_dev",
+            "value": 1127.3767,
+            "z_score_vs_train": 5.662
+          },
+          {
+            "feature": "dc_power_train_inv_z",
+            "value": 2.754,
+            "z_score_vs_train": 2.754
+          }
+        ]
+      },
+      "explanation": "Statistical anomaly detected by Isolation Forest (score=0.993 >= threshold=0.568) with no deterministic rule violation. Primary drivers: ac_power_baseline_ratio=42.0303 (z=+37.61), ac_power_baseline_dev=1127.3767 (z=+5.66), dc_power_train_inv_z=2.754 (z=+2.75). Treat as an operational review signal rather than a confirmed failure."
+    },
+    {
+      "plant_id": "4136001",
+      "inverter_id": "rrq4fwE8jgrTyWY",
+      "timestamp": "2020-06-14T12:30:00+00:00",
+      "split": "test",
+      "anomaly_score": 0.980302,
+      "severity": "medium",
+      "evidence": {
+        "dc_power": 1177.2733,
+        "ac_power": 1148.7533,
+        "irradiation": 0.9214,
+        "module_temperature": 48.9349,
+        "baseline_ac_power": 27.4767,
+        "ac_power_baseline_ratio": 41.8083,
+        "weather_context_missing": false,
+        "top_contributing_features": [
+          {
+            "feature": "ac_power_baseline_ratio",
+            "value": 41.8083,
+            "z_score_vs_train": 37.41
+          },
+          {
+            "feature": "ac_power_baseline_dev",
+            "value": 1121.2767,
+            "z_score_vs_train": 5.632
+          },
+          {
+            "feature": "dc_power_train_inv_z",
+            "value": 2.7357,
+            "z_score_vs_train": 2.736
+          }
+        ]
+      },
+      "explanation": "Statistical anomaly detected by Isolation Forest (score=0.980 >= threshold=0.568) with no deterministic rule violation. Primary drivers: ac_power_baseline_ratio=41.8083 (z=+37.41), ac_power_baseline_dev=1121.2767 (z=+5.63), dc_power_train_inv_z=2.7357 (z=+2.74). Treat as an operational review signal rather than a confirmed failure."
+    },
+    {
+      "plant_id": "4136001",
+      "inverter_id": "rrq4fwE8jgrTyWY",
+      "timestamp": "2020-06-13T12:15:00+00:00",
+      "split": "test",
+      "anomaly_score": 0.966745,
+      "severity": "medium",
+      "evidence": {
+        "dc_power": 1164.4667,
+        "ac_power": 1136.5733,
+        "irradiation": 0.902,
+        "module_temperature": 48.5382,
+        "baseline_ac_power": 27.4767,
+        "ac_power_baseline_ratio": 41.365,
+        "weather_context_missing": false,
+        "top_contributing_features": [
+          {
+            "feature": "ac_power_baseline_ratio",
+            "value": 41.365,
+            "z_score_vs_train": 37.003
+          },
+          {
+            "feature": "ac_power_baseline_dev",
+            "value": 1109.0967,
+            "z_score_vs_train": 5.572
+          },
+          {
+            "feature": "dc_power_train_inv_z",
+            "value": 2.6991,
+            "z_score_vs_train": 2.699
+          }
+        ]
+      },
+      "explanation": "Statistical anomaly detected by Isolation Forest (score=0.967 >= threshold=0.568) with no deterministic rule violation. Primary drivers: ac_power_baseline_ratio=41.365 (z=+37.00), ac_power_baseline_dev=1109.0967 (z=+5.57), dc_power_train_inv_z=2.6991 (z=+2.70). Treat as an operational review signal rather than a confirmed failure."
+    }
+  ],
+  "detected_abnormal_pattern_examples": [
+    {
+      "plant_id": "4135001",
+      "inverter_id": "bvBOhCH3iADSZry",
+      "timestamp": "2020-06-14T11:15:00+00:00",
+      "split": "test",
+      "anomaly_score": 1.0,
+      "severity": "high",
+      "triggered_rules": [
+        "RULE_DAYTIME_ZERO_GENERATION"
+      ],
+      "evidence": {
+        "dc_power": 0.0,
+        "ac_power": 0.0,
+        "irradiation": 0.6502,
+        "module_temperature": 43.9493,
+        "baseline_ac_power": 986.675,
+        "ac_power_baseline_ratio": 0.0,
+        "weather_context_missing": false,
+        "top_contributing_features": [
+          {
+            "feature": "dc_power_roll_std_4",
+            "value": 4849.7734,
+            "z_score_vs_train": 7.666
+          },
+          {
+            "feature": "ac_power_roll_std_4",
+            "value": 473.7074,
+            "z_score_vs_train": 5.364
+          },
+          {
+            "feature": "efficiency_ratio_vs_baseline",
+            "value": 0.0,
+            "z_score_vs_train": -5.03
+          }
+        ]
+      },
+      "explanation": "Engineering rule anomaly (RULE_DAYTIME_ZERO_GENERATION): Near-zero AC generation (0.00) under daytime irradiance (0.650). Isolation Forest score (1.000) also exceeds threshold (0.568). Note: flagged condition requires field verification and is not a confirmed hardware failure.",
+      "recommended_action": "Inspect inverter fault codes, DC/AC breaker status, and grid connection logs; verify whether planned curtailment occurred."
+    },
+    {
+      "plant_id": "4135001",
+      "inverter_id": "z9Y9gH1T5YWrNuG",
+      "timestamp": "2020-06-09T10:00:00+00:00",
+      "split": "validation",
+      "anomaly_score": 1.0,
+      "severity": "high",
+      "triggered_rules": [
+        "RULE_DAYTIME_ZERO_GENERATION"
+      ],
+      "evidence": {
+        "dc_power": 0.0,
+        "ac_power": 0.0,
+        "irradiation": 0.4063,
+        "module_temperature": 40.6556,
+        "baseline_ac_power": 865.608,
+        "ac_power_baseline_ratio": 0.0,
+        "weather_context_missing": false,
+        "top_contributing_features": [
+          {
+            "feature": "ac_power_diff_1",
+            "value": -913.2875,
+            "z_score_vs_train": -7.24
+          },
+          {
+            "feature": "dc_power_roll_std_4",
+            "value": 3654.994,
+            "z_score_vs_train": 5.646
+          },
+          {
+            "feature": "efficiency_ratio_vs_baseline",
+            "value": 0.0,
+            "z_score_vs_train": -5.03
+          }
+        ]
+      },
+      "explanation": "Engineering rule anomaly (RULE_DAYTIME_ZERO_GENERATION): Near-zero AC generation (0.00) under daytime irradiance (0.406). Isolation Forest score (1.000) also exceeds threshold (0.568). Note: flagged condition requires field verification and is not a confirmed hardware failure.",
+      "recommended_action": "Inspect inverter fault codes, DC/AC breaker status, and grid connection logs; verify whether planned curtailment occurred."
+    },
+    {
+      "plant_id": "4136001",
+      "inverter_id": "NgDl19wMapZy17u",
+      "timestamp": "2020-06-14T13:00:00+00:00",
+      "split": "test",
+      "anomaly_score": 0.994323,
+      "severity": "high",
+      "triggered_rules": [
+        "RULE_DAYTIME_ZERO_GENERATION"
+      ],
+      "evidence": {
+        "dc_power": 0.0,
+        "ac_power": 0.0,
+        "irradiation": 0.903,
+        "module_temperature": 52.9858,
+        "baseline_ac_power": 1066.2667,
+        "ac_power_baseline_ratio": 0.0,
+        "weather_context_missing": false,
+        "top_contributing_features": [
+          {
+            "feature": "ac_power_diff_1",
+            "value": -1034.1467,
+            "z_score_vs_train": -8.199
+          },
+          {
+            "feature": "ac_power_roll_std_4",
+            "value": 490.616,
+            "z_score_vs_train": 5.58
+          },
+          {
+            "feature": "ac_power_baseline_dev",
+            "value": -1066.2667,
+            "z_score_vs_train": -5.214
+          }
+        ]
+      },
+      "explanation": "Engineering rule anomaly (RULE_DAYTIME_ZERO_GENERATION): Near-zero AC generation (0.00) under daytime irradiance (0.903). Isolation Forest score (0.994) also exceeds threshold (0.568). Note: flagged condition requires field verification and is not a confirmed hardware failure.",
+      "recommended_action": "Inspect inverter fault codes, DC/AC breaker status, and grid connection logs; verify whether planned curtailment occurred."
+    },
+    {
+      "plant_id": "4135001",
+      "inverter_id": "1BY6WEcLGh8j5v7",
+      "timestamp": "2020-06-14T11:15:00+00:00",
+      "split": "test",
+      "anomaly_score": 0.991953,
+      "severity": "high",
+      "triggered_rules": [
+        "RULE_DAYTIME_ZERO_GENERATION"
+      ],
+      "evidence": {
+        "dc_power": 0.0,
+        "ac_power": 0.0,
+        "irradiation": 0.6502,
+        "module_temperature": 43.9493,
+        "baseline_ac_power": 997.1375,
+        "ac_power_baseline_ratio": 0.0,
+        "weather_context_missing": false,
+        "top_contributing_features": [
+          {
+            "feature": "dc_power_roll_std_4",
+            "value": 4805.9586,
+            "z_score_vs_train": 7.592
+          },
+          {
+            "feature": "ac_power_roll_std_4",
+            "value": 469.3893,
+            "z_score_vs_train": 5.309
+          },
+          {
+            "feature": "efficiency_ratio_vs_baseline",
+            "value": 0.0,
+            "z_score_vs_train": -5.03
+          }
+        ]
+      },
+      "explanation": "Engineering rule anomaly (RULE_DAYTIME_ZERO_GENERATION): Near-zero AC generation (0.00) under daytime irradiance (0.650). Isolation Forest score (0.992) also exceeds threshold (0.568). Note: flagged condition requires field verification and is not a confirmed hardware failure.",
+      "recommended_action": "Inspect inverter fault codes, DC/AC breaker status, and grid connection logs; verify whether planned curtailment occurred."
+    },
+    {
+      "plant_id": "4135001",
+      "inverter_id": "bvBOhCH3iADSZry",
+      "timestamp": "2020-06-14T11:00:00+00:00",
+      "split": "test",
+      "anomaly_score": 0.959952,
+      "severity": "medium",
+      "triggered_rules": [
+        "RULE_SEVERE_UNDERPERFORMANCE"
+      ],
+      "evidence": {
+        "dc_power": 2474.5,
+        "ac_power": 241.6375,
+        "irradiation": 0.6407,
+        "module_temperature": 47.2752,
+        "baseline_ac_power": 986.675,
+        "ac_power_baseline_ratio": 0.2449,
+        "weather_context_missing": false,
+        "top_contributing_features": [
+          {
+            "feature": "ac_power_diff_1",
+            "value": -828.4482,
+            "z_score_vs_train": -6.568
+          },
+          {
+            "feature": "dc_power_roll_std_4",
+            "value": 3414.403,
+            "z_score_vs_train": 5.239
+          },
+          {
+            "feature": "ac_power_baseline_dev",
+            "value": -745.0375,
+            "z_score_vs_train": -3.621
+          }
+        ]
+      },
+      "explanation": "Engineering rule anomaly (RULE_SEVERE_UNDERPERFORMANCE): AC power (241.64) is 24.5% of inverter hourly baseline (986.67) under irradiance 0.641. Isolation Forest score (0.960) also exceeds threshold (0.568). Note: flagged condition requires field verification and is not a confirmed hardware failure.",
+      "recommended_action": "Compare string currents and check for partial shading, soiling, tripped string fuses, or inverter derating."
+    }
+  ]
+}

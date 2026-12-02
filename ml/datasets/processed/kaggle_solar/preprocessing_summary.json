@@ -1,0 +1,402 @@
+{
+  "quality_report": {
+    "original_row_count": 142917,
+    "processed_row_count": 136476,
+    "duplicate_count": 0,
+    "missing_value_percentages": {
+      "timestamp": 0.0,
+      "plant_id": 0.0,
+      "inverter_id": 0.0,
+      "dc_power": 0.0,
+      "ac_power": 0.0,
+      "daily_yield": 0.0,
+      "total_yield": 0.0,
+      "ambient_temperature": 0.0029,
+      "module_temperature": 0.0029,
+      "irradiation": 0.0029
+    },
+    "invalid_value_count": 0,
+    "unmatched_weather_records": 4,
+    "plant_wise_record_count": {
+      "4135001": 68778,
+      "4136001": 67698
+    },
+    "inverter_wise_record_count": {
+      "1BY6WEcLGh8j5v7": 3154,
+      "1IF53ai7Xc0U56Y": 3119,
+      "3PZuoBAID5Wc2HD": 3118,
+      "4UPUqMRk7TRMgml": 3195,
+      "7JYdWkrLSPkdwr4": 3133,
+      "81aHJ1q11NBPMrL": 3259,
+      "9kRcWv60rDACzjR": 3259,
+      "Et9kgGMDl729KT4": 3195,
+      "IQ2d7wF4YD8zU1Q": 2355,
+      "LYwnQax7tkwH5Cb": 3259,
+      "LlT2YUhhzqhg5Sw": 3259,
+      "McdE0feGgRqW7Ca": 3124,
+      "Mx2yZCDsyf6DPfv": 3195,
+      "NgDl19wMapZy17u": 2355,
+      "PeE6FRyGXUgsRhN": 3259,
+      "Qf4GUc1pJu5T6c6": 3195,
+      "Quc1TzYxW2pYoWX": 3195,
+      "V94E5Ben1TlhnDV": 3259,
+      "VHMLBKoKgIrUVDU": 3133,
+      "WRmjgnKYAwPKWDb": 3118,
+      "WcxssY2VbP4hApt": 3259,
+      "YxYtjZvoooNbGkE": 3104,
+      "ZnxXDlPa8U1GXgE": 3130,
+      "ZoEaEvLYb1n2sOq": 3123,
+      "adLQvlD726eNBSB": 3119,
+      "bvBOhCH3iADSZry": 3155,
+      "iCRJl6heRkivqQ3": 3125,
+      "ih0vzX44oOqAx2f": 3130,
+      "mqwcsP2rE7J0TFp": 2355,
+      "oZ35aAeoifZaQzV": 3195,
+      "oZZkBaNadn6DNKz": 3259,
+      "pkci93gMrogZuBj": 3125,
+      "q49J1IKaHRwDQnt": 3259,
+      "rGa61gmuvPhdLxV": 3124,
+      "rrq4fwE8jgrTyWY": 3259,
+      "sjndEbLyjtCKgGv": 3124,
+      "uHbuxQJl8lW7ozc": 3125,
+      "vOuJvMaM2sgwLmb": 3259,
+      "wCURE6d3bPkepu2": 3126,
+      "xMbIugepa2P7lBB": 2355,
+      "xoJJ8DcxJEcupym": 3259,
+      "z9Y9gH1T5YWrNuG": 3126,
+      "zBIq5rxdHJRwDNY": 3119,
+      "zVJPv84UY57bAof": 3124
+    },
+    "timestamp_range": {
+      "min": "2020-05-15T00:00:00+00:00",
+      "max": "2020-06-17T23:45:00+00:00"
+    },
+    "data_type_validation": {
+      "timestamp": "datetime64[ns, UTC]",
+      "plant_id": "str",
+      "inverter_id": "str",
+      "dc_power": "float64",
+      "ac_power": "float64",
+      "daily_yield": "float64",
+      "total_yield": "float64",
+      "ambient_temperature": "float64",
+      "module_temperature": "float64",
+      "irradiation": "float64",
+      "dataset_source": "str",
+      "data_quality_flags": "object"
+    },
+    "processing_status": "completed",
+    "cleaning_details": [
+      {
+        "source_file": "Plant_1_Generation_Data.csv",
+        "original_rows": 68778,
+        "duplicate_rows_removed": 0,
+        "retained_rows": 68778,
+        "invalid_timestamp_rows": 0,
+        "invalid_numeric_cells": 0,
+        "negative_value_flags": 0,
+        "implausible_value_flags": 0
+      },
+      {
+        "source_file": "Plant_2_Generation_Data.csv",
+        "original_rows": 67698,
+        "duplicate_rows_removed": 0,
+        "retained_rows": 67698,
+        "invalid_timestamp_rows": 0,
+        "invalid_numeric_cells": 0,
+        "negative_value_flags": 0,
+        "implausible_value_flags": 0
+      },
+      {
+        "source_file": "Plant_1_Weather_Sensor_Data.csv",
+        "original_rows": 3182,
+        "duplicate_rows_removed": 0,
+        "retained_rows": 3182,
+        "invalid_timestamp_rows": 0,
+        "invalid_numeric_cells": 0,
+        "negative_value_flags": 0,
+        "implausible_value_flags": 0
+      },
+      {
+        "source_file": "Plant_2_Weather_Sensor_Data.csv",
+        "original_rows": 3259,
+        "duplicate_rows_removed": 0,
+        "retained_rows": 3259,
+        "invalid_timestamp_rows": 0,
+        "invalid_numeric_cells": 0,
+        "negative_value_flags": 0,
+        "implausible_value_flags": 0
+      }
+    ],
+    "integration_details": {
+      "tolerance_minutes": 5.0,
+      "combined_generation_rows": 136476,
+      "combined_weather_rows": 6441,
+      "standardized_rows": 136476,
+      "unparseable_or_incomplete_generation_rows_excluded": 0,
+      "matched_generation_rows": 136472,
+      "unmatched_generation_rows": 4
+    },
+    "inspection_details": {
+      "total_original_rows": 142917,
+      "total_exact_duplicates": 0,
+      "files": {
+        "plant_1_generation": {
+          "row_count": 68778,
+          "columns": [
+            "DATE_TIME",
+            "PLANT_ID",
+            "SOURCE_KEY",
+            "DC_POWER",
+            "AC_POWER",
+            "DAILY_YIELD",
+            "TOTAL_YIELD"
+          ],
+          "expected_columns": [
+            "DATE_TIME",
+            "PLANT_ID",
+            "SOURCE_KEY",
+            "DC_POWER",
+            "AC_POWER",
+            "DAILY_YIELD",
+            "TOTAL_YIELD"
+          ],
+          "inferred_dtypes": {
+            "DATE_TIME": "datetime_string",
+            "PLANT_ID": "string",
+            "SOURCE_KEY": "string",
+            "DC_POWER": "float64",
+            "AC_POWER": "float64",
+            "DAILY_YIELD": "float64",
+            "TOTAL_YIELD": "float64"
+          },
+          "missing_counts": {
+            "DATE_TIME": 0,
+            "PLANT_ID": 0,
+            "SOURCE_KEY": 0,
+            "DC_POWER": 0,
+            "AC_POWER": 0,
+            "DAILY_YIELD": 0,
+            "TOTAL_YIELD": 0
+          },
+          "missing_percentages": {
+            "DATE_TIME": 0.0,
+            "PLANT_ID": 0.0,
+            "SOURCE_KEY": 0.0,
+            "DC_POWER": 0.0,
+            "AC_POWER": 0.0,
+            "DAILY_YIELD": 0.0,
+            "TOTAL_YIELD": 0.0
+          },
+          "exact_duplicate_count": 0,
+          "file_name": "Plant_1_Generation_Data.csv",
+          "file_path": "D:\\Chinna\\CODING\\SERVICENOW\\ml\\datasets\\raw\\kaggle_solar\\Plant_1_Generation_Data.csv"
+        },
+        "plant_1_weather": {
+          "row_count": 3182,
+          "columns": [
+            "DATE_TIME",
+            "PLANT_ID",
+            "SOURCE_KEY",
+            "AMBIENT_TEMPERATURE",
+            "MODULE_TEMPERATURE",
+            "IRRADIATION"
+          ],
+          "expected_columns": [
+            "DATE_TIME",
+            "PLANT_ID",
+            "SOURCE_KEY",
+            "AMBIENT_TEMPERATURE",
+            "MODULE_TEMPERATURE",
+            "IRRADIATION"
+          ],
+          "inferred_dtypes": {
+            "DATE_TIME": "datetime_string",
+            "PLANT_ID": "string",
+            "SOURCE_KEY": "string",
+            "AMBIENT_TEMPERATURE": "float64",
+            "MODULE_TEMPERATURE": "float64",
+            "IRRADIATION": "float64"
+          },
+          "missing_counts": {
+            "DATE_TIME": 0,
+            "PLANT_ID": 0,
+            "SOURCE_KEY": 0,
+            "AMBIENT_TEMPERATURE": 0,
+            "MODULE_TEMPERATURE": 0,
+            "IRRADIATION": 0
+          },
+          "missing_percentages": {
+            "DATE_TIME": 0.0,
+            "PLANT_ID": 0.0,
+            "SOURCE_KEY": 0.0,
+            "AMBIENT_TEMPERATURE": 0.0,
+            "MODULE_TEMPERATURE": 0.0,
+            "IRRADIATION": 0.0
+          },
+          "exact_duplicate_count": 0,
+          "file_name": "Plant_1_Weather_Sensor_Data.csv",
+          "file_path": "D:\\Chinna\\CODING\\SERVICENOW\\ml\\datasets\\raw\\kaggle_solar\\Plant_1_Weather_Sensor_Data.csv"
+        },
+        "plant_2_generation": {
+          "row_count": 67698,
+          "columns": [
+            "DATE_TIME",
+            "PLANT_ID",
+            "SOURCE_KEY",
+            "DC_POWER",
+            "AC_POWER",
+            "DAILY_YIELD",
+            "TOTAL_YIELD"
+          ],
+          "expected_columns": [
+            "DATE_TIME",
+            "PLANT_ID",
+            "SOURCE_KEY",
+            "DC_POWER",
+            "AC_POWER",
+            "DAILY_YIELD",
+            "TOTAL_YIELD"
+          ],
+          "inferred_dtypes": {
+            "DATE_TIME": "datetime_string",
+            "PLANT_ID": "string",
+            "SOURCE_KEY": "string",
+            "DC_POWER": "float64",
+            "AC_POWER": "float64",
+            "DAILY_YIELD": "float64",
+            "TOTAL_YIELD": "float64"
+          },
+          "missing_counts": {
+            "DATE_TIME": 0,
+            "PLANT_ID": 0,
+            "SOURCE_KEY": 0,
+            "DC_POWER": 0,
+            "AC_POWER": 0,
+            "DAILY_YIELD": 0,
+            "TOTAL_YIELD": 0
+          },
+          "missing_percentages": {
+            "DATE_TIME": 0.0,
+            "PLANT_ID": 0.0,
+            "SOURCE_KEY": 0.0,
+            "DC_POWER": 0.0,
+            "AC_POWER": 0.0,
+            "DAILY_YIELD": 0.0,
+            "TOTAL_YIELD": 0.0
+          },
+          "exact_duplicate_count": 0,
+          "file_name": "Plant_2_Generation_Data.csv",
+          "file_path": "D:\\Chinna\\CODING\\SERVICENOW\\ml\\datasets\\raw\\kaggle_solar\\Plant_2_Generation_Data.csv"
+        },
+        "plant_2_weather": {
+          "row_count": 3259,
+          "columns": [
+            "DATE_TIME",
+            "PLANT_ID",
+            "SOURCE_KEY",
+            "AMBIENT_TEMPERATURE",
+            "MODULE_TEMPERATURE",
+            "IRRADIATION"
+          ],
+          "expected_columns": [
+            "DATE_TIME",
+            "PLANT_ID",
+            "SOURCE_KEY",
+            "AMBIENT_TEMPERATURE",
+            "MODULE_TEMPERATURE",
+            "IRRADIATION"
+          ],
+          "inferred_dtypes": {
+            "DATE_TIME": "datetime_string",
+            "PLANT_ID": "string",
+            "SOURCE_KEY": "string",
+            "AMBIENT_TEMPERATURE": "float64",
+            "MODULE_TEMPERATURE": "float64",
+            "IRRADIATION": "float64"
+          },
+          "missing_counts": {
+            "DATE_TIME": 0,
+            "PLANT_ID": 0,
+            "SOURCE_KEY": 0,
+            "AMBIENT_TEMPERATURE": 0,
+            "MODULE_TEMPERATURE": 0,
+            "IRRADIATION": 0
+          },
+          "missing_percentages": {
+            "DATE_TIME": 0.0,
+            "PLANT_ID": 0.0,
+            "SOURCE_KEY": 0.0,
+            "AMBIENT_TEMPERATURE": 0.0,
+            "MODULE_TEMPERATURE": 0.0,
+            "IRRADIATION": 0.0
+          },
+          "exact_duplicate_count": 0,
+          "file_name": "Plant_2_Weather_Sensor_Data.csv",
+          "file_path": "D:\\Chinna\\CODING\\SERVICENOW\\ml\\datasets\\raw\\kaggle_solar\\Plant_2_Weather_Sensor_Data.csv"
+        }
+      }
+    }
+  },
+  "ml_preparation": {
+    "split_strategy": "chronological_timestamp_ordered",
+    "feature_columns": [
+      "dc_power",
+      "ac_power",
+      "daily_yield",
+      "total_yield",
+      "ambient_temperature",
+      "module_temperature",
+      "irradiation"
+    ],
+    "scaled_feature_columns": [
+      "scaled_dc_power",
+      "scaled_ac_power",
+      "scaled_daily_yield",
+      "scaled_total_yield",
+      "scaled_ambient_temperature",
+      "scaled_module_temperature",
+      "scaled_irradiation"
+    ],
+    "identifier_columns": [
+      "timestamp",
+      "plant_id",
+      "inverter_id",
+      "dataset_source",
+      "data_quality_flags"
+    ],
+    "is_fault_labeled": false,
+    "label_status": "unlabeled_historical",
+    "scaler_fit_split": "train_only",
+    "splits": {
+      "train": {
+        "rows": 93444,
+        "timestamp_min": "2020-05-15T00:00:00+00:00",
+        "timestamp_max": "2020-06-07T19:00:00+00:00"
+      },
+      "validation": {
+        "rows": 21516,
+        "timestamp_min": "2020-06-07T19:15:00+00:00",
+        "timestamp_max": "2020-06-12T21:15:00+00:00"
+      },
+      "test": {
+        "rows": 21516,
+        "timestamp_min": "2020-06-12T21:30:00+00:00",
+        "timestamp_max": "2020-06-17T23:45:00+00:00"
+      }
+    },
+    "artifacts": {
+      "train_csv": "D:\\Chinna\\CODING\\SERVICENOW\\ml\\datasets\\processed\\kaggle_solar\\ml_ready\\train.csv",
+      "val_csv": "D:\\Chinna\\CODING\\SERVICENOW\\ml\\datasets\\processed\\kaggle_solar\\ml_ready\\val.csv",
+      "test_csv": "D:\\Chinna\\CODING\\SERVICENOW\\ml\\datasets\\processed\\kaggle_solar\\ml_ready\\test.csv",
+      "scaler_pipeline": "D:\\Chinna\\CODING\\SERVICENOW\\ml\\datasets\\processed\\kaggle_solar\\ml_ready\\scaler_pipeline.joblib"
+    }
+  },
+  "database_storage": null,
+  "exported_files": {
+    "combined_generation_weather": "D:\\Chinna\\CODING\\SERVICENOW\\ml\\datasets\\processed\\kaggle_solar\\combined_generation_weather.csv",
+    "cleaned_generation": "D:\\Chinna\\CODING\\SERVICENOW\\ml\\datasets\\processed\\kaggle_solar\\cleaned_generation.csv",
+    "cleaned_weather": "D:\\Chinna\\CODING\\SERVICENOW\\ml\\datasets\\processed\\kaggle_solar\\cleaned_weather.csv",
+    "preprocessing_summary": "D:\\Chinna\\CODING\\SERVICENOW\\ml\\datasets\\processed\\kaggle_solar\\preprocessing_summary.json"
+  }
+}
